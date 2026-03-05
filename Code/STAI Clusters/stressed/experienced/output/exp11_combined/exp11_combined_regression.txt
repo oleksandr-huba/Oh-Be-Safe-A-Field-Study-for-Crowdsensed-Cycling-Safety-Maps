@@ -1,0 +1,26 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:          hr_change_pct   R-squared:                       0.023
+Model:                            OLS   Adj. R-squared:                 -0.017
+Method:                 Least Squares   F-statistic:                    0.5735
+Date:                Fri, 07 Nov 2025   Prob (F-statistic):              0.567
+Time:                        12:31:07   Log-Likelihood:                -122.03
+No. Observations:                  51   AIC:                             250.1
+Df Residuals:                      48   BIC:                             255.9
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+=====================================================================================
+                        coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------------
+Intercept             4.8516      1.156      4.195      0.000       2.526       7.177
+Confirmed            -0.3419      0.379     -0.903      0.371      -1.103       0.420
+I(Confirmed ** 2)     0.0187      0.025      0.735      0.466      -0.032       0.070
+==============================================================================
+Omnibus:                        5.453   Durbin-Watson:                   1.206
+Prob(Omnibus):                  0.065   Jarque-Bera (JB):                4.803
+Skew:                           0.748   Prob(JB):                       0.0906
+Kurtosis:                       3.148   Cond. No.                         284.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

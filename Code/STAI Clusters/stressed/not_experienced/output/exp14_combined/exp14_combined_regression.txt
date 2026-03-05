@@ -1,0 +1,28 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:          hr_change_pct   R-squared:                       0.750
+Model:                            OLS   Adj. R-squared:                  0.500
+Method:                 Least Squares   F-statistic:                     3.000
+Date:                Fri, 07 Nov 2025   Prob (F-statistic):              0.333
+Time:                        12:31:39   Log-Likelihood:                -2.4322
+No. Observations:                   3   AIC:                             8.864
+Df Residuals:                       1   BIC:                             7.062
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+=====================================================================================
+                        coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------------
+Intercept             1.3677      0.608      2.251      0.266      -6.353       9.089
+Confirmed             2.2577      0.998      2.261      0.265     -10.428      14.944
+I(Confirmed ** 2)    -0.6082      0.305     -1.992      0.296      -4.489       3.272
+==============================================================================
+Omnibus:                          nan   Durbin-Watson:                   2.500
+Prob(Omnibus):                    nan   Jarque-Bera (JB):                0.281
+Skew:                           0.000   Prob(JB):                        0.869
+Kurtosis:                       1.500   Cond. No.                          inf
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The smallest eigenvalue is      0. This might indicate that there are
+strong multicollinearity problems or that the design matrix is singular.

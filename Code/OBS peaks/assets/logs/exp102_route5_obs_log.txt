@@ -1,0 +1,13 @@
+2025-11-06 14:38:38,761 [INFO] === Processing started for exp102_route5_obs.csv ===
+2025-11-06 14:38:38,764 [INFO] Left[68]=19.0 (≤20) -> replaced with avg(21.00,114.00) = 67.50.
+2025-11-06 14:38:38,764 [INFO] Left[69]=18.0 (≤20) -> replaced with avg(67.50,114.00) = 90.75.
+2025-11-06 14:38:38,764 [INFO] Left[70]=8.0 (≤20) -> replaced with avg(90.75,114.00) = 102.38.
+2025-11-06 14:38:38,764 [INFO] Left[101]=16.0 (≤20) -> replaced with avg(164.00,56.00) = 110.00.
+2025-11-06 14:38:38,764 [INFO] Right[65]=20.0 (≤20) -> replaced with avg(25.00,41.00) = 33.00.
+2025-11-06 14:38:38,764 [INFO] Right[72]=16.0 (≤20) -> replaced with avg(77.00,33.00) = 55.00.
+2025-11-06 14:38:38,765 [INFO] Dropped columns: Course, HDOP, Satellites, BatteryLevel, InsidePrivacyArea
+2025-11-06 14:38:38,769 [INFO] [DONE] Saved cleaned CSV: exp102_route5_obs.csv (6 replacements).
+2025-11-06 14:38:38,808 [INFO] 📊 HTML report created: D:\summer-of-research\STAI safety score\OBS peaks\assets\html\exp102_route5_obs_power2.html
+2025-11-06 14:38:38,844 [INFO] 📊 HTML report created: D:\summer-of-research\STAI safety score\OBS peaks\assets\html\exp102_route5_obs_power3.html
+2025-11-06 14:38:38,844 [INFO] Finished processing exp102_route5_obs.csv
+

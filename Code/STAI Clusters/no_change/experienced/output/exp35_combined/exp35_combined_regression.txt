@@ -1,0 +1,28 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:          hr_change_pct   R-squared:                       0.062
+Model:                            OLS   Adj. R-squared:                 -0.313
+Method:                 Least Squares   F-statistic:                    0.1657
+Date:                Fri, 07 Nov 2025   Prob (F-statistic):              0.852
+Time:                        12:28:42   Log-Likelihood:                -11.484
+No. Observations:                   8   AIC:                             28.97
+Df Residuals:                       5   BIC:                             29.21
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+=====================================================================================
+                        coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------------
+Intercept             1.6078      3.528      0.456      0.668      -7.462      10.677
+Confirmed             0.3508      0.815      0.430      0.685      -1.745       2.447
+I(Confirmed ** 2)    -0.0201      0.042     -0.482      0.650      -0.127       0.087
+==============================================================================
+Omnibus:                        0.968   Durbin-Watson:                   1.905
+Prob(Omnibus):                  0.616   Jarque-Bera (JB):                0.576
+Skew:                          -0.032   Prob(JB):                        0.750
+Kurtosis:                       1.687   Cond. No.                     1.18e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 1.18e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.

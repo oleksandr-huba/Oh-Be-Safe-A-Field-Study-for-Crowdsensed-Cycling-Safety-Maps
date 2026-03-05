@@ -1,0 +1,36 @@
+[2025-11-06 15:38:08] === Processing exp36_Miran_route4_watch.csv ===
+[2025-11-06 15:38:08] [INFO] Loaded 1372 rows from exp36_Miran_route4_watch.csv
+[2025-11-06 15:38:08] [INFO] Starting window = 5s
+[2025-11-06 15:38:08] [INFO] Computed 276 windows (5s).
+[2025-11-06 15:38:08] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\5s\exp36_Miran_route4_watch_5s_features.csv
+[2025-11-06 15:38:08] [INFO] Saved chart: exp36_Miran_route4_watch_5s_power2.html
+[2025-11-06 15:38:08] [INFO] Saved chart: exp36_Miran_route4_watch_5s_power3.html
+[2025-11-06 15:38:08] [INFO] Starting window = 10s
+[2025-11-06 15:38:08] [INFO] Computed 138 windows (10s).
+[2025-11-06 15:38:08] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\10s\exp36_Miran_route4_watch_10s_features.csv
+[2025-11-06 15:38:08] [INFO] Saved chart: exp36_Miran_route4_watch_10s_power2.html
+[2025-11-06 15:38:09] [INFO] Saved chart: exp36_Miran_route4_watch_10s_power3.html
+[2025-11-06 15:38:09] [INFO] Starting window = 15s
+[2025-11-06 15:38:09] [INFO] Computed 93 windows (15s).
+[2025-11-06 15:38:09] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\15s\exp36_Miran_route4_watch_15s_features.csv
+[2025-11-06 15:38:09] [INFO] Saved chart: exp36_Miran_route4_watch_15s_power2.html
+[2025-11-06 15:38:09] [INFO] Saved chart: exp36_Miran_route4_watch_15s_power3.html
+[2025-11-06 15:38:09] [SUCCESS] Completed exp36_Miran_route4_watch.csv
+[2025-11-06 15:39:02] === Processing exp36_Miran_route4_watch.csv ===
+[2025-11-06 15:39:02] [INFO] Loaded 1372 rows from exp36_Miran_route4_watch.csv
+[2025-11-06 15:39:02] [INFO] Starting window = 5s
+[2025-11-06 15:39:02] [INFO] Computed 276 windows (5s).
+[2025-11-06 15:39:02] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\5s\exp36_Miran_route4_watch_5s_features.csv
+[2025-11-06 15:39:02] [INFO] Saved chart: exp36_Miran_route4_watch_5s_power2.html
+[2025-11-06 15:39:02] [INFO] Saved chart: exp36_Miran_route4_watch_5s_power3.html
+[2025-11-06 15:39:02] [INFO] Starting window = 10s
+[2025-11-06 15:39:02] [INFO] Computed 138 windows (10s).
+[2025-11-06 15:39:02] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\10s\exp36_Miran_route4_watch_10s_features.csv
+[2025-11-06 15:39:02] [INFO] Saved chart: exp36_Miran_route4_watch_10s_power2.html
+[2025-11-06 15:39:02] [INFO] Saved chart: exp36_Miran_route4_watch_10s_power3.html
+[2025-11-06 15:39:02] [INFO] Starting window = 15s
+[2025-11-06 15:39:02] [INFO] Computed 93 windows (15s).
+[2025-11-06 15:39:02] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\15s\exp36_Miran_route4_watch_15s_features.csv
+[2025-11-06 15:39:02] [INFO] Saved chart: exp36_Miran_route4_watch_15s_power2.html
+[2025-11-06 15:39:02] [INFO] Saved chart: exp36_Miran_route4_watch_15s_power3.html
+[2025-11-06 15:39:02] [SUCCESS] Completed exp36_Miran_route4_watch.csv

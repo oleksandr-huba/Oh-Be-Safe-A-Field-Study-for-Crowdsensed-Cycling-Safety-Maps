@@ -1,0 +1,36 @@
+[2025-11-06 15:38:13] === Processing exp64_Ibrahim_route3_watch.csv ===
+[2025-11-06 15:38:13] [INFO] Loaded 1212 rows from exp64_Ibrahim_route3_watch.csv
+[2025-11-06 15:38:13] [INFO] Starting window = 5s
+[2025-11-06 15:38:13] [INFO] Computed 243 windows (5s).
+[2025-11-06 15:38:13] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\5s\exp64_Ibrahim_route3_watch_5s_features.csv
+[2025-11-06 15:38:13] [INFO] Saved chart: exp64_Ibrahim_route3_watch_5s_power2.html
+[2025-11-06 15:38:13] [INFO] Saved chart: exp64_Ibrahim_route3_watch_5s_power3.html
+[2025-11-06 15:38:13] [INFO] Starting window = 10s
+[2025-11-06 15:38:13] [INFO] Computed 122 windows (10s).
+[2025-11-06 15:38:13] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\10s\exp64_Ibrahim_route3_watch_10s_features.csv
+[2025-11-06 15:38:13] [INFO] Saved chart: exp64_Ibrahim_route3_watch_10s_power2.html
+[2025-11-06 15:38:13] [INFO] Saved chart: exp64_Ibrahim_route3_watch_10s_power3.html
+[2025-11-06 15:38:13] [INFO] Starting window = 15s
+[2025-11-06 15:38:13] [INFO] Computed 82 windows (15s).
+[2025-11-06 15:38:13] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\15s\exp64_Ibrahim_route3_watch_15s_features.csv
+[2025-11-06 15:38:13] [INFO] Saved chart: exp64_Ibrahim_route3_watch_15s_power2.html
+[2025-11-06 15:38:13] [INFO] Saved chart: exp64_Ibrahim_route3_watch_15s_power3.html
+[2025-11-06 15:38:13] [SUCCESS] Completed exp64_Ibrahim_route3_watch.csv
+[2025-11-06 15:39:06] === Processing exp64_Ibrahim_route3_watch.csv ===
+[2025-11-06 15:39:06] [INFO] Loaded 1212 rows from exp64_Ibrahim_route3_watch.csv
+[2025-11-06 15:39:06] [INFO] Starting window = 5s
+[2025-11-06 15:39:06] [INFO] Computed 243 windows (5s).
+[2025-11-06 15:39:06] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\5s\exp64_Ibrahim_route3_watch_5s_features.csv
+[2025-11-06 15:39:06] [INFO] Saved chart: exp64_Ibrahim_route3_watch_5s_power2.html
+[2025-11-06 15:39:06] [INFO] Saved chart: exp64_Ibrahim_route3_watch_5s_power3.html
+[2025-11-06 15:39:06] [INFO] Starting window = 10s
+[2025-11-06 15:39:06] [INFO] Computed 122 windows (10s).
+[2025-11-06 15:39:06] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\10s\exp64_Ibrahim_route3_watch_10s_features.csv
+[2025-11-06 15:39:06] [INFO] Saved chart: exp64_Ibrahim_route3_watch_10s_power2.html
+[2025-11-06 15:39:06] [INFO] Saved chart: exp64_Ibrahim_route3_watch_10s_power3.html
+[2025-11-06 15:39:06] [INFO] Starting window = 15s
+[2025-11-06 15:39:06] [INFO] Computed 82 windows (15s).
+[2025-11-06 15:39:06] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\15s\exp64_Ibrahim_route3_watch_15s_features.csv
+[2025-11-06 15:39:06] [INFO] Saved chart: exp64_Ibrahim_route3_watch_15s_power2.html
+[2025-11-06 15:39:06] [INFO] Saved chart: exp64_Ibrahim_route3_watch_15s_power3.html
+[2025-11-06 15:39:06] [SUCCESS] Completed exp64_Ibrahim_route3_watch.csv

@@ -1,0 +1,273 @@
+2025-11-06 14:38:40,719 [INFO] === Processing started for exp26_route2_obs.csv ===
+2025-11-06 14:38:40,723 [INFO] Left[26] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,723 [INFO] Left[27] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,723 [INFO] Left[28] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,723 [INFO] Left[29] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,723 [INFO] Left[30] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,723 [INFO] Left[31] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,723 [INFO] Left[32] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,723 [INFO] Left[33] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,723 [INFO] Left[35] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,723 [INFO] Left[36] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,723 [INFO] Left[37] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,723 [INFO] Left[38] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,723 [INFO] Left[39] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,723 [INFO] Left[40] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,723 [INFO] Left[42] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,724 [INFO] Left[43] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,724 [INFO] Left[44] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,724 [INFO] Left[45]=3.0 (≤20) -> replaced with avg(289.00,142.00) = 215.50.
+2025-11-06 14:38:40,724 [INFO] Left[46]=11.0 (≤20) -> replaced with avg(215.50,142.00) = 178.75.
+2025-11-06 14:38:40,724 [INFO] Left[47]=11.0 (≤20) -> replaced with avg(178.75,142.00) = 160.38.
+2025-11-06 14:38:40,724 [INFO] Left[48]=2.0 (≤20) -> replaced with avg(160.38,142.00) = 151.19.
+2025-11-06 14:38:40,724 [INFO] Left[49]=3.0 (≤20) -> replaced with avg(151.19,142.00) = 146.59.
+2025-11-06 14:38:40,724 [INFO] Left[50]=4.0 (≤20) -> replaced with avg(146.59,142.00) = 144.30.
+2025-11-06 14:38:40,725 [INFO] Left[51]=4.0 (≤20) -> replaced with avg(144.30,142.00) = 143.15.
+2025-11-06 14:38:40,725 [INFO] Left[52]=3.0 (≤20) -> replaced with avg(143.15,142.00) = 142.57.
+2025-11-06 14:38:40,725 [INFO] Left[53]=3.0 (≤20) -> replaced with avg(142.57,142.00) = 142.29.
+2025-11-06 14:38:40,725 [INFO] Left[54]=3.0 (≤20) -> replaced with avg(142.29,142.00) = 142.14.
+2025-11-06 14:38:40,725 [INFO] Left[55]=3.0 (≤20) -> replaced with avg(142.14,142.00) = 142.07.
+2025-11-06 14:38:40,725 [INFO] Left[56]=2.0 (≤20) -> replaced with avg(142.07,142.00) = 142.04.
+2025-11-06 14:38:40,725 [INFO] Left[57]=3.0 (≤20) -> replaced with avg(142.04,142.00) = 142.02.
+2025-11-06 14:38:40,725 [INFO] Left[58]=4.0 (≤20) -> replaced with avg(142.02,142.00) = 142.01.
+2025-11-06 14:38:40,725 [INFO] Left[59]=3.0 (≤20) -> replaced with avg(142.01,142.00) = 142.00.
+2025-11-06 14:38:40,725 [INFO] Left[60]=3.0 (≤20) -> replaced with avg(142.00,142.00) = 142.00.
+2025-11-06 14:38:40,725 [INFO] Left[61]=4.0 (≤20) -> replaced with avg(142.00,142.00) = 142.00.
+2025-11-06 14:38:40,725 [INFO] Left[62]=4.0 (≤20) -> replaced with avg(142.00,142.00) = 142.00.
+2025-11-06 14:38:40,726 [INFO] Left[63]=4.0 (≤20) -> replaced with avg(142.00,142.00) = 142.00.
+2025-11-06 14:38:40,726 [INFO] Left[64]=4.0 (≤20) -> replaced with avg(142.00,142.00) = 142.00.
+2025-11-06 14:38:40,726 [INFO] Left[65]=1.0 (≤20) -> replaced with avg(142.00,142.00) = 142.00.
+2025-11-06 14:38:40,726 [INFO] Left[66]=4.0 (≤20) -> replaced with avg(142.00,142.00) = 142.00.
+2025-11-06 14:38:40,726 [INFO] Left[67]=2.0 (≤20) -> replaced with avg(142.00,142.00) = 142.00.
+2025-11-06 14:38:40,726 [INFO] Left[68] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,726 [INFO] Left[69]=1.0 (≤20) -> replaced with avg(289.00,142.00) = 215.50.
+2025-11-06 14:38:40,726 [INFO] Left[70] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,726 [INFO] Left[71]=1.0 (≤20) -> replaced with avg(289.00,142.00) = 215.50.
+2025-11-06 14:38:40,726 [INFO] Left[72]=1.0 (≤20) -> replaced with avg(215.50,142.00) = 178.75.
+2025-11-06 14:38:40,726 [INFO] Left[73]=1.0 (≤20) -> replaced with avg(178.75,142.00) = 160.38.
+2025-11-06 14:38:40,726 [INFO] Left[74]=2.0 (≤20) -> replaced with avg(160.38,142.00) = 151.19.
+2025-11-06 14:38:40,726 [INFO] Left[76] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,726 [INFO] Left[78]=4.0 (≤20) -> replaced with avg(255.00,217.00) = 236.00.
+2025-11-06 14:38:40,727 [INFO] Right[5] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,727 [INFO] Right[7]=20.0 (≤20) -> replaced with avg(24.00,21.00) = 22.50.
+2025-11-06 14:38:40,727 [INFO] Right[8]=20.0 (≤20) -> replaced with avg(22.50,21.00) = 21.75.
+2025-11-06 14:38:40,727 [INFO] Right[9]=17.0 (≤20) -> replaced with avg(21.75,21.00) = 21.38.
+2025-11-06 14:38:40,727 [INFO] Right[10]=17.0 (≤20) -> replaced with avg(21.38,21.00) = 21.19.
+2025-11-06 14:38:40,727 [INFO] Right[15] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,727 [INFO] Right[17] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,727 [INFO] Right[18]=20.0 (≤20) -> replaced with avg(289.00,26.00) = 157.50.
+2025-11-06 14:38:40,727 [INFO] Right[19] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,727 [INFO] Right[20] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,727 [INFO] Right[21]=19.0 (≤20) -> replaced with avg(289.00,26.00) = 157.50.
+2025-11-06 14:38:40,727 [INFO] Right[22]=16.0 (≤20) -> replaced with avg(157.50,26.00) = 91.75.
+2025-11-06 14:38:40,727 [INFO] Right[23]=19.0 (≤20) -> replaced with avg(91.75,26.00) = 58.88.
+2025-11-06 14:38:40,727 [INFO] Right[27] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,727 [INFO] Right[34]=1.0 (≤20) -> replaced with avg(32.00,33.00) = 32.50.
+2025-11-06 14:38:40,727 [INFO] Right[35] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,727 [INFO] Right[36] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,727 [INFO] Right[37]=2.0 (≤20) -> replaced with avg(289.00,33.00) = 161.00.
+2025-11-06 14:38:40,727 [INFO] Right[38]=2.0 (≤20) -> replaced with avg(161.00,33.00) = 97.00.
+2025-11-06 14:38:40,728 [INFO] Right[39]=10.0 (≤20) -> replaced with avg(97.00,33.00) = 65.00.
+2025-11-06 14:38:40,728 [INFO] Right[40]=1.0 (≤20) -> replaced with avg(65.00,33.00) = 49.00.
+2025-11-06 14:38:40,728 [INFO] Right[41]=1.0 (≤20) -> replaced with avg(49.00,33.00) = 41.00.
+2025-11-06 14:38:40,728 [INFO] Right[42]=1.0 (≤20) -> replaced with avg(41.00,33.00) = 37.00.
+2025-11-06 14:38:40,728 [INFO] Right[43]=13.0 (≤20) -> replaced with avg(37.00,33.00) = 35.00.
+2025-11-06 14:38:40,728 [INFO] Right[44]=14.0 (≤20) -> replaced with avg(35.00,33.00) = 34.00.
+2025-11-06 14:38:40,728 [INFO] Right[45]=1.0 (≤20) -> replaced with avg(34.00,33.00) = 33.50.
+2025-11-06 14:38:40,728 [INFO] Right[46]=1.0 (≤20) -> replaced with avg(33.50,33.00) = 33.25.
+2025-11-06 14:38:40,728 [INFO] Right[47] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,728 [INFO] Right[48] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,728 [INFO] Right[49] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,728 [INFO] Right[50] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,728 [INFO] Right[51] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,728 [INFO] Right[52] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,728 [INFO] Right[58] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,728 [INFO] Right[59] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,728 [INFO] Right[60] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,728 [INFO] Right[61] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,728 [INFO] Right[62] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,728 [INFO] Right[63] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,728 [INFO] Right[64] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,728 [INFO] Right[65] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,728 [INFO] Right[67] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,728 [INFO] Right[68] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,728 [INFO] Right[70] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,728 [INFO] Right[71] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,728 [INFO] Right[72] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[73] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[76] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[78] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[80] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[81] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[84] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[86] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[87] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[88] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[89] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[90] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[91] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[92] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[93] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[94] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[95] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[96] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[97] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[98] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[100] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[101] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[102] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[103] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[105] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[106] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[347] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[353]=1.0 (≤20) -> replaced with avg(70.00,49.00) = 59.50.
+2025-11-06 14:38:40,729 [INFO] Right[389] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[401] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[410] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[411] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,729 [INFO] Right[412] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[413] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[414] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[415] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[416] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[418] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[420] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[421] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[422] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[436] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[441] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[445] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[446] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[490] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[512] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[513] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[514] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[515] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[582] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[595] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[596] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[597] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[618] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[646] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[648] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[655] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[658] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[660] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[661] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[662] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[665] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[671] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[672] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[673] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,730 [INFO] Right[674] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[676] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[677] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[678] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[681] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[723] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[801] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[802] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[803] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[805] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[806] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[807] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[808] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[809] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[812] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[813] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[814] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[832] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[842] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[843] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[845] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[846] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[854] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[857] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[859] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[862] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[864] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[867] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[869] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[895] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[898] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[903] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[904] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[927] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[934] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[952] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,731 [INFO] Right[953] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[976] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[978] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[986] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[992] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[993] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[994] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[995] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[996] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[997] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[998] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[999] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1000] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1001] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1002] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1003] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1004] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1005] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1006] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1007] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1008] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1010] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1012] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1013] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1014] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1015] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1016] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1017] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1018] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1019] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1020] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1021] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1022] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1023] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1024] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1025] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1026] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1027] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,732 [INFO] Right[1028] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1029] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1030] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1031] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1034] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1039] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1043] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1044] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1045] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1046] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1047] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1093] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1094] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1095] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1096] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1097] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1098] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1099] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1110] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1126] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1127] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1153] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1156] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1165] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1175] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1179] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1180] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1182] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,733 [INFO] Right[1183]=1.0 (≤20) -> replaced with avg(289.00,112.00) = 200.50.
+2025-11-06 14:38:40,733 [INFO] Right[1186] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,734 [INFO] Right[1203] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,734 [INFO] Right[1206] empty -> replaced with max (289.0).
+2025-11-06 14:38:40,735 [INFO] Dropped columns: Course, HDOP, Satellites, BatteryLevel, InsidePrivacyArea
+2025-11-06 14:38:40,740 [INFO] [DONE] Saved cleaned CSV: exp26_route2_obs.csv (266 replacements).
+2025-11-06 14:38:40,784 [INFO] 📊 HTML report created: D:\summer-of-research\STAI safety score\OBS peaks\assets\html\exp26_route2_obs_power2.html
+2025-11-06 14:38:40,823 [INFO] 📊 HTML report created: D:\summer-of-research\STAI safety score\OBS peaks\assets\html\exp26_route2_obs_power3.html
+2025-11-06 14:38:40,823 [INFO] Finished processing exp26_route2_obs.csv
+

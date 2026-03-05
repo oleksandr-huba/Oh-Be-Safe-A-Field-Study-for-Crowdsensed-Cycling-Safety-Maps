@@ -1,0 +1,36 @@
+[2025-11-06 15:38:11] === Processing exp51_Sajjad_route3_watch.csv ===
+[2025-11-06 15:38:11] [INFO] Loaded 1116 rows from exp51_Sajjad_route3_watch.csv
+[2025-11-06 15:38:11] [INFO] Starting window = 5s
+[2025-11-06 15:38:11] [INFO] Computed 224 windows (5s).
+[2025-11-06 15:38:11] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\5s\exp51_Sajjad_route3_watch_5s_features.csv
+[2025-11-06 15:38:11] [INFO] Saved chart: exp51_Sajjad_route3_watch_5s_power2.html
+[2025-11-06 15:38:11] [INFO] Saved chart: exp51_Sajjad_route3_watch_5s_power3.html
+[2025-11-06 15:38:11] [INFO] Starting window = 10s
+[2025-11-06 15:38:11] [INFO] Computed 113 windows (10s).
+[2025-11-06 15:38:11] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\10s\exp51_Sajjad_route3_watch_10s_features.csv
+[2025-11-06 15:38:11] [INFO] Saved chart: exp51_Sajjad_route3_watch_10s_power2.html
+[2025-11-06 15:38:11] [INFO] Saved chart: exp51_Sajjad_route3_watch_10s_power3.html
+[2025-11-06 15:38:11] [INFO] Starting window = 15s
+[2025-11-06 15:38:11] [INFO] Computed 76 windows (15s).
+[2025-11-06 15:38:11] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\15s\exp51_Sajjad_route3_watch_15s_features.csv
+[2025-11-06 15:38:11] [INFO] Saved chart: exp51_Sajjad_route3_watch_15s_power2.html
+[2025-11-06 15:38:11] [INFO] Saved chart: exp51_Sajjad_route3_watch_15s_power3.html
+[2025-11-06 15:38:11] [SUCCESS] Completed exp51_Sajjad_route3_watch.csv
+[2025-11-06 15:39:04] === Processing exp51_Sajjad_route3_watch.csv ===
+[2025-11-06 15:39:04] [INFO] Loaded 1116 rows from exp51_Sajjad_route3_watch.csv
+[2025-11-06 15:39:04] [INFO] Starting window = 5s
+[2025-11-06 15:39:04] [INFO] Computed 224 windows (5s).
+[2025-11-06 15:39:04] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\5s\exp51_Sajjad_route3_watch_5s_features.csv
+[2025-11-06 15:39:04] [INFO] Saved chart: exp51_Sajjad_route3_watch_5s_power2.html
+[2025-11-06 15:39:04] [INFO] Saved chart: exp51_Sajjad_route3_watch_5s_power3.html
+[2025-11-06 15:39:04] [INFO] Starting window = 10s
+[2025-11-06 15:39:04] [INFO] Computed 113 windows (10s).
+[2025-11-06 15:39:04] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\10s\exp51_Sajjad_route3_watch_10s_features.csv
+[2025-11-06 15:39:04] [INFO] Saved chart: exp51_Sajjad_route3_watch_10s_power2.html
+[2025-11-06 15:39:04] [INFO] Saved chart: exp51_Sajjad_route3_watch_10s_power3.html
+[2025-11-06 15:39:04] [INFO] Starting window = 15s
+[2025-11-06 15:39:04] [INFO] Computed 76 windows (15s).
+[2025-11-06 15:39:04] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\15s\exp51_Sajjad_route3_watch_15s_features.csv
+[2025-11-06 15:39:04] [INFO] Saved chart: exp51_Sajjad_route3_watch_15s_power2.html
+[2025-11-06 15:39:04] [INFO] Saved chart: exp51_Sajjad_route3_watch_15s_power3.html
+[2025-11-06 15:39:04] [SUCCESS] Completed exp51_Sajjad_route3_watch.csv

@@ -1,0 +1,36 @@
+[2025-11-06 15:38:11] === Processing exp52_Alex_route2_watch.csv ===
+[2025-11-06 15:38:11] [INFO] Loaded 1321 rows from exp52_Alex_route2_watch.csv
+[2025-11-06 15:38:11] [INFO] Starting window = 5s
+[2025-11-06 15:38:11] [INFO] Computed 265 windows (5s).
+[2025-11-06 15:38:11] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\5s\exp52_Alex_route2_watch_5s_features.csv
+[2025-11-06 15:38:11] [INFO] Saved chart: exp52_Alex_route2_watch_5s_power2.html
+[2025-11-06 15:38:11] [INFO] Saved chart: exp52_Alex_route2_watch_5s_power3.html
+[2025-11-06 15:38:11] [INFO] Starting window = 10s
+[2025-11-06 15:38:11] [INFO] Computed 133 windows (10s).
+[2025-11-06 15:38:11] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\10s\exp52_Alex_route2_watch_10s_features.csv
+[2025-11-06 15:38:11] [INFO] Saved chart: exp52_Alex_route2_watch_10s_power2.html
+[2025-11-06 15:38:11] [INFO] Saved chart: exp52_Alex_route2_watch_10s_power3.html
+[2025-11-06 15:38:11] [INFO] Starting window = 15s
+[2025-11-06 15:38:11] [INFO] Computed 89 windows (15s).
+[2025-11-06 15:38:11] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\15s\exp52_Alex_route2_watch_15s_features.csv
+[2025-11-06 15:38:11] [INFO] Saved chart: exp52_Alex_route2_watch_15s_power2.html
+[2025-11-06 15:38:11] [INFO] Saved chart: exp52_Alex_route2_watch_15s_power3.html
+[2025-11-06 15:38:11] [SUCCESS] Completed exp52_Alex_route2_watch.csv
+[2025-11-06 15:39:04] === Processing exp52_Alex_route2_watch.csv ===
+[2025-11-06 15:39:04] [INFO] Loaded 1321 rows from exp52_Alex_route2_watch.csv
+[2025-11-06 15:39:04] [INFO] Starting window = 5s
+[2025-11-06 15:39:04] [INFO] Computed 265 windows (5s).
+[2025-11-06 15:39:04] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\5s\exp52_Alex_route2_watch_5s_features.csv
+[2025-11-06 15:39:04] [INFO] Saved chart: exp52_Alex_route2_watch_5s_power2.html
+[2025-11-06 15:39:04] [INFO] Saved chart: exp52_Alex_route2_watch_5s_power3.html
+[2025-11-06 15:39:04] [INFO] Starting window = 10s
+[2025-11-06 15:39:04] [INFO] Computed 133 windows (10s).
+[2025-11-06 15:39:04] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\10s\exp52_Alex_route2_watch_10s_features.csv
+[2025-11-06 15:39:04] [INFO] Saved chart: exp52_Alex_route2_watch_10s_power2.html
+[2025-11-06 15:39:04] [INFO] Saved chart: exp52_Alex_route2_watch_10s_power3.html
+[2025-11-06 15:39:04] [INFO] Starting window = 15s
+[2025-11-06 15:39:04] [INFO] Computed 89 windows (15s).
+[2025-11-06 15:39:04] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\15s\exp52_Alex_route2_watch_15s_features.csv
+[2025-11-06 15:39:04] [INFO] Saved chart: exp52_Alex_route2_watch_15s_power2.html
+[2025-11-06 15:39:04] [INFO] Saved chart: exp52_Alex_route2_watch_15s_power3.html
+[2025-11-06 15:39:04] [SUCCESS] Completed exp52_Alex_route2_watch.csv

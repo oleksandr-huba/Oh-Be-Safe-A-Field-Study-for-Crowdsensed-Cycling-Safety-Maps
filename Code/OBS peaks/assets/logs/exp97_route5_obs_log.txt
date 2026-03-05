@@ -1,0 +1,967 @@
+2025-11-06 14:38:48,919 [INFO] === Processing started for exp97_route5_obs.csv ===
+2025-11-06 14:38:48,921 [INFO] Left[0] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,921 [INFO] Left[1] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,921 [INFO] Left[2] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,921 [INFO] Left[3] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,921 [INFO] Left[4] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,921 [INFO] Left[5] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[6] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[7] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[8] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[9] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[10] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[11] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[12] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[13] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[14] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[15] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[16] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[17] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[18] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[19] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[20] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[21] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[22] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[23] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[24] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[26] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[27] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[28] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[29] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[30] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[31] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[32] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[33] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[34] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[35]=1.0 (≤20) -> replaced with avg(285.00,197.00) = 241.00.
+2025-11-06 14:38:48,922 [INFO] Left[36] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[37] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[38] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[39] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[40] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,922 [INFO] Left[41] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[42] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[43]=1.0 (≤20) -> replaced with avg(285.00,197.00) = 241.00.
+2025-11-06 14:38:48,923 [INFO] Left[44] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[45] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[46] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[47] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[48] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[49] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[50] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[51] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[52] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[53] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[54] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[55] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[56] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[57] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[58] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[59] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[61] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[62] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[63] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[64] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[65] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[66] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[72] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[73] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[75] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[77] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[78] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[79] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[80] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[81] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,923 [INFO] Left[84] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[86] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[87] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[88] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[90] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[91] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[93] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[94] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[95] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[97] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[98] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[99] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[100] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[101] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[102] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[103] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[106] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[107] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[108] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[109] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[110] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[111] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[112] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[113] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[114] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[115] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[116] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[117] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[119] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[122] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[123] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[124] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[125] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[126] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[127] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,924 [INFO] Left[128] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,925 [INFO] Left[129] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,925 [INFO] Left[130] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,925 [INFO] Left[135] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,925 [INFO] Left[136] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,925 [INFO] Left[137] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,925 [INFO] Left[138] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,925 [INFO] Left[139] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,925 [INFO] Left[141]=18.0 (≤20) -> replaced with avg(37.00,21.00) = 29.00.
+2025-11-06 14:38:48,925 [INFO] Left[142]=16.0 (≤20) -> replaced with avg(29.00,21.00) = 25.00.
+2025-11-06 14:38:48,925 [INFO] Left[144]=18.0 (≤20) -> replaced with avg(21.00,22.00) = 21.50.
+2025-11-06 14:38:48,925 [INFO] Left[146]=15.0 (≤20) -> replaced with avg(22.00,21.00) = 21.50.
+2025-11-06 14:38:48,925 [INFO] Left[147]=19.0 (≤20) -> replaced with avg(21.50,21.00) = 21.25.
+2025-11-06 14:38:48,925 [INFO] Left[148]=17.0 (≤20) -> replaced with avg(21.25,21.00) = 21.12.
+2025-11-06 14:38:48,925 [INFO] Left[151]=19.0 (≤20) -> replaced with avg(27.00,21.00) = 24.00.
+2025-11-06 14:38:48,925 [INFO] Left[152]=17.0 (≤20) -> replaced with avg(24.00,21.00) = 22.50.
+2025-11-06 14:38:48,925 [INFO] Left[153]=20.0 (≤20) -> replaced with avg(22.50,21.00) = 21.75.
+2025-11-06 14:38:48,925 [INFO] Left[154]=16.0 (≤20) -> replaced with avg(21.75,21.00) = 21.38.
+2025-11-06 14:38:48,925 [INFO] Left[155]=19.0 (≤20) -> replaced with avg(21.38,21.00) = 21.19.
+2025-11-06 14:38:48,925 [INFO] Left[156]=15.0 (≤20) -> replaced with avg(21.19,21.00) = 21.09.
+2025-11-06 14:38:48,925 [INFO] Left[159]=16.0 (≤20) -> replaced with avg(22.00,23.00) = 22.50.
+2025-11-06 14:38:48,925 [INFO] Left[161]=19.0 (≤20) -> replaced with avg(23.00,22.00) = 22.50.
+2025-11-06 14:38:48,925 [INFO] Left[162]=19.0 (≤20) -> replaced with avg(22.50,22.00) = 22.25.
+2025-11-06 14:38:48,925 [INFO] Left[163]=14.0 (≤20) -> replaced with avg(22.25,22.00) = 22.12.
+2025-11-06 14:38:48,925 [INFO] Left[165]=20.0 (≤20) -> replaced with avg(22.00,21.00) = 21.50.
+2025-11-06 14:38:48,925 [INFO] Left[166]=20.0 (≤20) -> replaced with avg(21.50,21.00) = 21.25.
+2025-11-06 14:38:48,926 [INFO] Left[167]=19.0 (≤20) -> replaced with avg(21.25,21.00) = 21.12.
+2025-11-06 14:38:48,926 [INFO] Left[169]=19.0 (≤20) -> replaced with avg(21.00,22.00) = 21.50.
+2025-11-06 14:38:48,926 [INFO] Left[171]=20.0 (≤20) -> replaced with avg(22.00,26.00) = 24.00.
+2025-11-06 14:38:48,926 [INFO] Left[174]=18.0 (≤20) -> replaced with avg(21.00,25.00) = 23.00.
+2025-11-06 14:38:48,926 [INFO] Left[176]=15.0 (≤20) -> replaced with avg(25.00,21.00) = 23.00.
+2025-11-06 14:38:48,926 [INFO] Left[179]=18.0 (≤20) -> replaced with avg(23.00,24.00) = 23.50.
+2025-11-06 14:38:48,926 [INFO] Left[180]=18.0 (≤20) -> replaced with avg(23.50,24.00) = 23.75.
+2025-11-06 14:38:48,926 [INFO] Left[181]=19.0 (≤20) -> replaced with avg(23.75,24.00) = 23.88.
+2025-11-06 14:38:48,926 [INFO] Left[182]=18.0 (≤20) -> replaced with avg(23.88,24.00) = 23.94.
+2025-11-06 14:38:48,926 [INFO] Left[183]=17.0 (≤20) -> replaced with avg(23.94,24.00) = 23.97.
+2025-11-06 14:38:48,926 [INFO] Left[184]=20.0 (≤20) -> replaced with avg(23.97,24.00) = 23.98.
+2025-11-06 14:38:48,926 [INFO] Left[186]=20.0 (≤20) -> replaced with avg(24.00,39.00) = 31.50.
+2025-11-06 14:38:48,926 [INFO] Left[189]=18.0 (≤20) -> replaced with avg(45.00,27.00) = 36.00.
+2025-11-06 14:38:48,926 [INFO] Left[191]=17.0 (≤20) -> replaced with avg(27.00,38.00) = 32.50.
+2025-11-06 14:38:48,926 [INFO] Left[193]=15.0 (≤20) -> replaced with avg(38.00,26.00) = 32.00.
+2025-11-06 14:38:48,926 [INFO] Left[194]=20.0 (≤20) -> replaced with avg(32.00,26.00) = 29.00.
+2025-11-06 14:38:48,926 [INFO] Left[195]=17.0 (≤20) -> replaced with avg(29.00,26.00) = 27.50.
+2025-11-06 14:38:48,926 [INFO] Left[198]=19.0 (≤20) -> replaced with avg(31.00,23.00) = 27.00.
+2025-11-06 14:38:48,926 [INFO] Left[199]=14.0 (≤20) -> replaced with avg(27.00,23.00) = 25.00.
+2025-11-06 14:38:48,926 [INFO] Left[200]=16.0 (≤20) -> replaced with avg(25.00,23.00) = 24.00.
+2025-11-06 14:38:48,926 [INFO] Left[202]=18.0 (≤20) -> replaced with avg(23.00,25.00) = 24.00.
+2025-11-06 14:38:48,926 [INFO] Left[204]=16.0 (≤20) -> replaced with avg(25.00,22.00) = 23.50.
+2025-11-06 14:38:48,926 [INFO] Left[214]=20.0 (≤20) -> replaced with avg(42.00,33.00) = 37.50.
+2025-11-06 14:38:48,926 [INFO] Left[215]=14.0 (≤20) -> replaced with avg(37.50,33.00) = 35.25.
+2025-11-06 14:38:48,927 [INFO] Left[224]=20.0 (≤20) -> replaced with avg(36.00,21.00) = 28.50.
+2025-11-06 14:38:48,927 [INFO] Left[233]=17.0 (≤20) -> replaced with avg(32.00,25.00) = 28.50.
+2025-11-06 14:38:48,927 [INFO] Left[234]=19.0 (≤20) -> replaced with avg(28.50,25.00) = 26.75.
+2025-11-06 14:38:48,927 [INFO] Left[235]=17.0 (≤20) -> replaced with avg(26.75,25.00) = 25.88.
+2025-11-06 14:38:48,927 [INFO] Left[236]=20.0 (≤20) -> replaced with avg(25.88,25.00) = 25.44.
+2025-11-06 14:38:48,927 [INFO] Left[240]=20.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,927 [INFO] Left[243]=17.0 (≤20) -> replaced with avg(25.00,21.00) = 23.00.
+2025-11-06 14:38:48,927 [INFO] Left[250]=15.0 (≤20) -> replaced with avg(41.00,31.00) = 36.00.
+2025-11-06 14:38:48,927 [INFO] Left[252]=17.0 (≤20) -> replaced with avg(31.00,32.00) = 31.50.
+2025-11-06 14:38:48,927 [INFO] Left[254] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,927 [INFO] Left[255] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,927 [INFO] Left[256] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,927 [INFO] Left[257] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,927 [INFO] Left[258] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,927 [INFO] Left[259] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,927 [INFO] Left[260] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,927 [INFO] Left[261] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,927 [INFO] Left[262]=20.0 (≤20) -> replaced with avg(285.00,22.00) = 153.50.
+2025-11-06 14:38:48,927 [INFO] Left[263]=16.0 (≤20) -> replaced with avg(153.50,22.00) = 87.75.
+2025-11-06 14:38:48,927 [INFO] Left[265]=20.0 (≤20) -> replaced with avg(22.00,21.00) = 21.50.
+2025-11-06 14:38:48,927 [INFO] Left[266]=19.0 (≤20) -> replaced with avg(21.50,21.00) = 21.25.
+2025-11-06 14:38:48,927 [INFO] Left[267]=15.0 (≤20) -> replaced with avg(21.25,21.00) = 21.12.
+2025-11-06 14:38:48,928 [INFO] Left[268]=20.0 (≤20) -> replaced with avg(21.12,21.00) = 21.06.
+2025-11-06 14:38:48,928 [INFO] Left[269]=16.0 (≤20) -> replaced with avg(21.06,21.00) = 21.03.
+2025-11-06 14:38:48,928 [INFO] Left[270]=20.0 (≤20) -> replaced with avg(21.03,21.00) = 21.02.
+2025-11-06 14:38:48,928 [INFO] Left[271]=19.0 (≤20) -> replaced with avg(21.02,21.00) = 21.01.
+2025-11-06 14:38:48,928 [INFO] Left[272]=17.0 (≤20) -> replaced with avg(21.01,21.00) = 21.00.
+2025-11-06 14:38:48,928 [INFO] Left[273]=19.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,928 [INFO] Left[274]=18.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,928 [INFO] Left[275]=18.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,928 [INFO] Left[276]=18.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,928 [INFO] Left[277]=18.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,928 [INFO] Left[278]=20.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,928 [INFO] Left[279]=19.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,928 [INFO] Left[280]=18.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,929 [INFO] Left[281]=19.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,929 [INFO] Left[282]=19.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,929 [INFO] Left[283]=16.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,929 [INFO] Left[284]=18.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,929 [INFO] Left[285]=20.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,929 [INFO] Left[286]=20.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,929 [INFO] Left[287]=20.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,929 [INFO] Left[288]=20.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,929 [INFO] Left[290]=20.0 (≤20) -> replaced with avg(21.00,22.00) = 21.50.
+2025-11-06 14:38:48,929 [INFO] Left[291]=20.0 (≤20) -> replaced with avg(21.50,22.00) = 21.75.
+2025-11-06 14:38:48,929 [INFO] Left[293]=16.0 (≤20) -> replaced with avg(22.00,21.00) = 21.50.
+2025-11-06 14:38:48,929 [INFO] Left[296]=19.0 (≤20) -> replaced with avg(22.00,21.00) = 21.50.
+2025-11-06 14:38:48,929 [INFO] Left[297]=18.0 (≤20) -> replaced with avg(21.50,21.00) = 21.25.
+2025-11-06 14:38:48,929 [INFO] Left[299]=19.0 (≤20) -> replaced with avg(21.00,29.00) = 25.00.
+2025-11-06 14:38:48,929 [INFO] Left[300]=18.0 (≤20) -> replaced with avg(25.00,29.00) = 27.00.
+2025-11-06 14:38:48,929 [INFO] Left[301]=15.0 (≤20) -> replaced with avg(27.00,29.00) = 28.00.
+2025-11-06 14:38:48,929 [INFO] Left[302]=19.0 (≤20) -> replaced with avg(28.00,29.00) = 28.50.
+2025-11-06 14:38:48,929 [INFO] Left[303]=17.0 (≤20) -> replaced with avg(28.50,29.00) = 28.75.
+2025-11-06 14:38:48,929 [INFO] Left[304]=20.0 (≤20) -> replaced with avg(28.75,29.00) = 28.88.
+2025-11-06 14:38:48,929 [INFO] Left[305]=18.0 (≤20) -> replaced with avg(28.88,29.00) = 28.94.
+2025-11-06 14:38:48,929 [INFO] Left[306]=18.0 (≤20) -> replaced with avg(28.94,29.00) = 28.97.
+2025-11-06 14:38:48,929 [INFO] Left[309]=17.0 (≤20) -> replaced with avg(26.00,21.00) = 23.50.
+2025-11-06 14:38:48,930 [INFO] Left[310]=16.0 (≤20) -> replaced with avg(23.50,21.00) = 22.25.
+2025-11-06 14:38:48,930 [INFO] Left[311]=19.0 (≤20) -> replaced with avg(22.25,21.00) = 21.62.
+2025-11-06 14:38:48,930 [INFO] Left[313]=19.0 (≤20) -> replaced with avg(21.00,26.00) = 23.50.
+2025-11-06 14:38:48,930 [INFO] Left[317]=20.0 (≤20) -> replaced with avg(22.00,24.00) = 23.00.
+2025-11-06 14:38:48,930 [INFO] Left[319]=17.0 (≤20) -> replaced with avg(24.00,26.00) = 25.00.
+2025-11-06 14:38:48,930 [INFO] Left[320]=15.0 (≤20) -> replaced with avg(25.00,26.00) = 25.50.
+2025-11-06 14:38:48,930 [INFO] Left[322]=18.0 (≤20) -> replaced with avg(26.00,22.00) = 24.00.
+2025-11-06 14:38:48,930 [INFO] Left[324]=18.0 (≤20) -> replaced with avg(22.00,21.00) = 21.50.
+2025-11-06 14:38:48,930 [INFO] Left[325]=18.0 (≤20) -> replaced with avg(21.50,21.00) = 21.25.
+2025-11-06 14:38:48,930 [INFO] Left[327]=19.0 (≤20) -> replaced with avg(21.00,23.00) = 22.00.
+2025-11-06 14:38:48,930 [INFO] Left[328]=17.0 (≤20) -> replaced with avg(22.00,23.00) = 22.50.
+2025-11-06 14:38:48,930 [INFO] Left[330]=16.0 (≤20) -> replaced with avg(23.00,21.00) = 22.00.
+2025-11-06 14:38:48,930 [INFO] Left[331]=14.0 (≤20) -> replaced with avg(22.00,21.00) = 21.50.
+2025-11-06 14:38:48,930 [INFO] Left[332]=19.0 (≤20) -> replaced with avg(21.50,21.00) = 21.25.
+2025-11-06 14:38:48,930 [INFO] Left[334]=19.0 (≤20) -> replaced with avg(21.00,22.00) = 21.50.
+2025-11-06 14:38:48,930 [INFO] Left[335]=16.0 (≤20) -> replaced with avg(21.50,22.00) = 21.75.
+2025-11-06 14:38:48,930 [INFO] Left[340]=17.0 (≤20) -> replaced with avg(27.00,31.00) = 29.00.
+2025-11-06 14:38:48,930 [INFO] Left[341]=17.0 (≤20) -> replaced with avg(29.00,31.00) = 30.00.
+2025-11-06 14:38:48,930 [INFO] Left[342]=17.0 (≤20) -> replaced with avg(30.00,31.00) = 30.50.
+2025-11-06 14:38:48,930 [INFO] Left[343]=20.0 (≤20) -> replaced with avg(30.50,31.00) = 30.75.
+2025-11-06 14:38:48,930 [INFO] Left[348]=15.0 (≤20) -> replaced with avg(26.00,29.00) = 27.50.
+2025-11-06 14:38:48,930 [INFO] Left[351]=19.0 (≤20) -> replaced with avg(21.00,27.00) = 24.00.
+2025-11-06 14:38:48,930 [INFO] Left[352]=14.0 (≤20) -> replaced with avg(24.00,27.00) = 25.50.
+2025-11-06 14:38:48,930 [INFO] Left[355]=17.0 (≤20) -> replaced with avg(33.00,29.00) = 31.00.
+2025-11-06 14:38:48,931 [INFO] Left[357]=15.0 (≤20) -> replaced with avg(29.00,21.00) = 25.00.
+2025-11-06 14:38:48,931 [INFO] Left[358]=17.0 (≤20) -> replaced with avg(25.00,21.00) = 23.00.
+2025-11-06 14:38:48,931 [INFO] Left[362]=19.0 (≤20) -> replaced with avg(21.00,34.00) = 27.50.
+2025-11-06 14:38:48,931 [INFO] Left[363]=19.0 (≤20) -> replaced with avg(27.50,34.00) = 30.75.
+2025-11-06 14:38:48,931 [INFO] Left[364]=18.0 (≤20) -> replaced with avg(30.75,34.00) = 32.38.
+2025-11-06 14:38:48,931 [INFO] Left[366]=13.0 (≤20) -> replaced with avg(34.00,37.00) = 35.50.
+2025-11-06 14:38:48,931 [INFO] Left[367]=19.0 (≤20) -> replaced with avg(35.50,37.00) = 36.25.
+2025-11-06 14:38:48,931 [INFO] Left[368]=16.0 (≤20) -> replaced with avg(36.25,37.00) = 36.62.
+2025-11-06 14:38:48,931 [INFO] Left[371]=18.0 (≤20) -> replaced with avg(40.00,22.00) = 31.00.
+2025-11-06 14:38:48,931 [INFO] Left[374]=15.0 (≤20) -> replaced with avg(36.00,29.00) = 32.50.
+2025-11-06 14:38:48,931 [INFO] Left[376]=16.0 (≤20) -> replaced with avg(29.00,23.00) = 26.00.
+2025-11-06 14:38:48,931 [INFO] Left[377]=19.0 (≤20) -> replaced with avg(26.00,23.00) = 24.50.
+2025-11-06 14:38:48,931 [INFO] Left[378]=20.0 (≤20) -> replaced with avg(24.50,23.00) = 23.75.
+2025-11-06 14:38:48,931 [INFO] Left[381]=15.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,931 [INFO] Left[384]=20.0 (≤20) -> replaced with avg(39.00,34.00) = 36.50.
+2025-11-06 14:38:48,931 [INFO] Left[388]=17.0 (≤20) -> replaced with avg(22.00,25.00) = 23.50.
+2025-11-06 14:38:48,931 [INFO] Left[389]=19.0 (≤20) -> replaced with avg(23.50,25.00) = 24.25.
+2025-11-06 14:38:48,931 [INFO] Left[390]=18.0 (≤20) -> replaced with avg(24.25,25.00) = 24.62.
+2025-11-06 14:38:48,931 [INFO] Left[391]=19.0 (≤20) -> replaced with avg(24.62,25.00) = 24.81.
+2025-11-06 14:38:48,931 [INFO] Left[392]=18.0 (≤20) -> replaced with avg(24.81,25.00) = 24.91.
+2025-11-06 14:38:48,931 [INFO] Left[393]=20.0 (≤20) -> replaced with avg(24.91,25.00) = 24.95.
+2025-11-06 14:38:48,931 [INFO] Left[395]=17.0 (≤20) -> replaced with avg(25.00,21.00) = 23.00.
+2025-11-06 14:38:48,931 [INFO] Left[396]=19.0 (≤20) -> replaced with avg(23.00,21.00) = 22.00.
+2025-11-06 14:38:48,931 [INFO] Left[399]=18.0 (≤20) -> replaced with avg(25.00,22.00) = 23.50.
+2025-11-06 14:38:48,932 [INFO] Left[401]=17.0 (≤20) -> replaced with avg(22.00,21.00) = 21.50.
+2025-11-06 14:38:48,932 [INFO] Left[403]=17.0 (≤20) -> replaced with avg(21.00,26.00) = 23.50.
+2025-11-06 14:38:48,932 [INFO] Left[405]=18.0 (≤20) -> replaced with avg(26.00,21.00) = 23.50.
+2025-11-06 14:38:48,932 [INFO] Left[406]=19.0 (≤20) -> replaced with avg(23.50,21.00) = 22.25.
+2025-11-06 14:38:48,932 [INFO] Left[409]=16.0 (≤20) -> replaced with avg(21.00,26.00) = 23.50.
+2025-11-06 14:38:48,932 [INFO] Left[410]=18.0 (≤20) -> replaced with avg(23.50,26.00) = 24.75.
+2025-11-06 14:38:48,932 [INFO] Left[411]=16.0 (≤20) -> replaced with avg(24.75,26.00) = 25.38.
+2025-11-06 14:38:48,932 [INFO] Left[412]=17.0 (≤20) -> replaced with avg(25.38,26.00) = 25.69.
+2025-11-06 14:38:48,932 [INFO] Left[413]=20.0 (≤20) -> replaced with avg(25.69,26.00) = 25.84.
+2025-11-06 14:38:48,932 [INFO] Left[414]=19.0 (≤20) -> replaced with avg(25.84,26.00) = 25.92.
+2025-11-06 14:38:48,932 [INFO] Left[420]=14.0 (≤20) -> replaced with avg(34.00,23.00) = 28.50.
+2025-11-06 14:38:48,932 [INFO] Left[421]=17.0 (≤20) -> replaced with avg(28.50,23.00) = 25.75.
+2025-11-06 14:38:48,932 [INFO] Left[423]=15.0 (≤20) -> replaced with avg(23.00,26.00) = 24.50.
+2025-11-06 14:38:48,932 [INFO] Left[426]=16.0 (≤20) -> replaced with avg(26.00,21.00) = 23.50.
+2025-11-06 14:38:48,932 [INFO] Left[429]=20.0 (≤20) -> replaced with avg(30.00,21.00) = 25.50.
+2025-11-06 14:38:48,932 [INFO] Left[432]=17.0 (≤20) -> replaced with avg(26.00,28.00) = 27.00.
+2025-11-06 14:38:48,932 [INFO] Left[435]=20.0 (≤20) -> replaced with avg(21.00,28.00) = 24.50.
+2025-11-06 14:38:48,932 [INFO] Left[436]=18.0 (≤20) -> replaced with avg(24.50,28.00) = 26.25.
+2025-11-06 14:38:48,932 [INFO] Left[437]=17.0 (≤20) -> replaced with avg(26.25,28.00) = 27.12.
+2025-11-06 14:38:48,932 [INFO] Left[438]=20.0 (≤20) -> replaced with avg(27.12,28.00) = 27.56.
+2025-11-06 14:38:48,932 [INFO] Left[439]=16.0 (≤20) -> replaced with avg(27.56,28.00) = 27.78.
+2025-11-06 14:38:48,932 [INFO] Left[443]=19.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,932 [INFO] Left[444]=19.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,933 [INFO] Left[445]=17.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,933 [INFO] Left[446]=18.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,933 [INFO] Left[448] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,933 [INFO] Left[452]=18.0 (≤20) -> replaced with avg(25.00,21.00) = 23.00.
+2025-11-06 14:38:48,933 [INFO] Left[453]=17.0 (≤20) -> replaced with avg(23.00,21.00) = 22.00.
+2025-11-06 14:38:48,933 [INFO] Left[454]=16.0 (≤20) -> replaced with avg(22.00,21.00) = 21.50.
+2025-11-06 14:38:48,933 [INFO] Left[455]=20.0 (≤20) -> replaced with avg(21.50,21.00) = 21.25.
+2025-11-06 14:38:48,933 [INFO] Left[456]=17.0 (≤20) -> replaced with avg(21.25,21.00) = 21.12.
+2025-11-06 14:38:48,933 [INFO] Left[457]=16.0 (≤20) -> replaced with avg(21.12,21.00) = 21.06.
+2025-11-06 14:38:48,933 [INFO] Left[458]=14.0 (≤20) -> replaced with avg(21.06,21.00) = 21.03.
+2025-11-06 14:38:48,933 [INFO] Left[460] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,933 [INFO] Left[461] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,933 [INFO] Left[462] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,933 [INFO] Left[463] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,933 [INFO] Left[464] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,933 [INFO] Left[465] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,933 [INFO] Left[466] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,933 [INFO] Left[467] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,933 [INFO] Left[468] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,933 [INFO] Left[469] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,933 [INFO] Left[470] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,933 [INFO] Left[473]=16.0 (≤20) -> replaced with avg(30.00,21.00) = 25.50.
+2025-11-06 14:38:48,933 [INFO] Left[474]=18.0 (≤20) -> replaced with avg(25.50,21.00) = 23.25.
+2025-11-06 14:38:48,934 [INFO] Left[478]=17.0 (≤20) -> replaced with avg(27.00,24.00) = 25.50.
+2025-11-06 14:38:48,934 [INFO] Left[479]=20.0 (≤20) -> replaced with avg(25.50,24.00) = 24.75.
+2025-11-06 14:38:48,934 [INFO] Left[480]=20.0 (≤20) -> replaced with avg(24.75,24.00) = 24.38.
+2025-11-06 14:38:48,934 [INFO] Left[482]=20.0 (≤20) -> replaced with avg(24.00,30.00) = 27.00.
+2025-11-06 14:38:48,934 [INFO] Left[483]=17.0 (≤20) -> replaced with avg(27.00,30.00) = 28.50.
+2025-11-06 14:38:48,934 [INFO] Left[484]=19.0 (≤20) -> replaced with avg(28.50,30.00) = 29.25.
+2025-11-06 14:38:48,934 [INFO] Left[489]=19.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,934 [INFO] Left[492]=20.0 (≤20) -> replaced with avg(23.00,22.00) = 22.50.
+2025-11-06 14:38:48,934 [INFO] Left[499]=17.0 (≤20) -> replaced with avg(22.00,24.00) = 23.00.
+2025-11-06 14:38:48,934 [INFO] Left[500]=17.0 (≤20) -> replaced with avg(23.00,24.00) = 23.50.
+2025-11-06 14:38:48,934 [INFO] Left[507]=14.0 (≤20) -> replaced with avg(21.00,25.00) = 23.00.
+2025-11-06 14:38:48,934 [INFO] Left[508]=19.0 (≤20) -> replaced with avg(23.00,25.00) = 24.00.
+2025-11-06 14:38:48,934 [INFO] Left[509]=14.0 (≤20) -> replaced with avg(24.00,25.00) = 24.50.
+2025-11-06 14:38:48,934 [INFO] Left[510]=17.0 (≤20) -> replaced with avg(24.50,25.00) = 24.75.
+2025-11-06 14:38:48,934 [INFO] Left[511]=20.0 (≤20) -> replaced with avg(24.75,25.00) = 24.88.
+2025-11-06 14:38:48,934 [INFO] Left[513]=18.0 (≤20) -> replaced with avg(25.00,23.00) = 24.00.
+2025-11-06 14:38:48,934 [INFO] Left[514]=18.0 (≤20) -> replaced with avg(24.00,23.00) = 23.50.
+2025-11-06 14:38:48,934 [INFO] Left[517]=18.0 (≤20) -> replaced with avg(22.00,23.00) = 22.50.
+2025-11-06 14:38:48,934 [INFO] Left[520]=16.0 (≤20) -> replaced with avg(21.00,23.00) = 22.00.
+2025-11-06 14:38:48,934 [INFO] Left[521]=18.0 (≤20) -> replaced with avg(22.00,23.00) = 22.50.
+2025-11-06 14:38:48,934 [INFO] Left[522]=16.0 (≤20) -> replaced with avg(22.50,23.00) = 22.75.
+2025-11-06 14:38:48,935 [INFO] Left[523]=20.0 (≤20) -> replaced with avg(22.75,23.00) = 22.88.
+2025-11-06 14:38:48,935 [INFO] Left[524]=19.0 (≤20) -> replaced with avg(22.88,23.00) = 22.94.
+2025-11-06 14:38:48,935 [INFO] Left[525]=18.0 (≤20) -> replaced with avg(22.94,23.00) = 22.97.
+2025-11-06 14:38:48,935 [INFO] Left[527]=19.0 (≤20) -> replaced with avg(23.00,29.00) = 26.00.
+2025-11-06 14:38:48,935 [INFO] Left[528]=20.0 (≤20) -> replaced with avg(26.00,29.00) = 27.50.
+2025-11-06 14:38:48,935 [INFO] Left[529]=19.0 (≤20) -> replaced with avg(27.50,29.00) = 28.25.
+2025-11-06 14:38:48,935 [INFO] Left[530]=18.0 (≤20) -> replaced with avg(28.25,29.00) = 28.62.
+2025-11-06 14:38:48,935 [INFO] Left[536]=17.0 (≤20) -> replaced with avg(24.00,22.00) = 23.00.
+2025-11-06 14:38:48,935 [INFO] Left[539]=17.0 (≤20) -> replaced with avg(24.00,25.00) = 24.50.
+2025-11-06 14:38:48,935 [INFO] Left[540]=17.0 (≤20) -> replaced with avg(24.50,25.00) = 24.75.
+2025-11-06 14:38:48,935 [INFO] Left[541]=19.0 (≤20) -> replaced with avg(24.75,25.00) = 24.88.
+2025-11-06 14:38:48,935 [INFO] Left[543]=15.0 (≤20) -> replaced with avg(25.00,37.00) = 31.00.
+2025-11-06 14:38:48,935 [INFO] Left[548]=16.0 (≤20) -> replaced with avg(23.00,22.00) = 22.50.
+2025-11-06 14:38:48,935 [INFO] Left[549]=18.0 (≤20) -> replaced with avg(22.50,22.00) = 22.25.
+2025-11-06 14:38:48,935 [INFO] Left[550]=15.0 (≤20) -> replaced with avg(22.25,22.00) = 22.12.
+2025-11-06 14:38:48,935 [INFO] Left[552]=16.0 (≤20) -> replaced with avg(22.00,27.00) = 24.50.
+2025-11-06 14:38:48,935 [INFO] Left[553]=20.0 (≤20) -> replaced with avg(24.50,27.00) = 25.75.
+2025-11-06 14:38:48,935 [INFO] Left[554]=19.0 (≤20) -> replaced with avg(25.75,27.00) = 26.38.
+2025-11-06 14:38:48,935 [INFO] Left[556]=13.0 (≤20) -> replaced with avg(27.00,32.00) = 29.50.
+2025-11-06 14:38:48,935 [INFO] Left[558]=17.0 (≤20) -> replaced with avg(32.00,44.00) = 38.00.
+2025-11-06 14:38:48,935 [INFO] Left[560] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,935 [INFO] Left[561] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,935 [INFO] Left[562] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,935 [INFO] Left[563] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,935 [INFO] Left[564] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,936 [INFO] Left[565] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,936 [INFO] Left[567] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,936 [INFO] Left[568] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,936 [INFO] Left[571]=16.0 (≤20) -> replaced with avg(21.00,22.00) = 21.50.
+2025-11-06 14:38:48,936 [INFO] Left[573]=16.0 (≤20) -> replaced with avg(22.00,21.00) = 21.50.
+2025-11-06 14:38:48,936 [INFO] Left[574]=16.0 (≤20) -> replaced with avg(21.50,21.00) = 21.25.
+2025-11-06 14:38:48,936 [INFO] Left[575]=17.0 (≤20) -> replaced with avg(21.25,21.00) = 21.12.
+2025-11-06 14:38:48,936 [INFO] Left[577]=19.0 (≤20) -> replaced with avg(21.00,22.00) = 21.50.
+2025-11-06 14:38:48,936 [INFO] Left[578]=20.0 (≤20) -> replaced with avg(21.50,22.00) = 21.75.
+2025-11-06 14:38:48,936 [INFO] Left[579]=18.0 (≤20) -> replaced with avg(21.75,22.00) = 21.88.
+2025-11-06 14:38:48,936 [INFO] Left[580]=17.0 (≤20) -> replaced with avg(21.88,22.00) = 21.94.
+2025-11-06 14:38:48,936 [INFO] Left[582]=16.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,936 [INFO] Left[583]=20.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,936 [INFO] Left[586]=19.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,936 [INFO] Left[587]=19.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,936 [INFO] Left[588]=17.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,936 [INFO] Left[589]=20.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,936 [INFO] Left[590]=19.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,936 [INFO] Left[591]=20.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,936 [INFO] Left[592]=15.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,936 [INFO] Left[595]=16.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,936 [INFO] Left[596]=19.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,936 [INFO] Left[597]=16.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,936 [INFO] Left[598]=17.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,937 [INFO] Left[601]=19.0 (≤20) -> replaced with avg(21.00,25.00) = 23.00.
+2025-11-06 14:38:48,937 [INFO] Left[604]=20.0 (≤20) -> replaced with avg(23.00,22.00) = 22.50.
+2025-11-06 14:38:48,937 [INFO] Left[608]=20.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,937 [INFO] Left[609]=17.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,937 [INFO] Left[610]=20.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,937 [INFO] Left[611]=20.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,937 [INFO] Left[612]=17.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,937 [INFO] Left[613]=18.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,937 [INFO] Left[614]=20.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,937 [INFO] Left[618]=20.0 (≤20) -> replaced with avg(21.00,22.00) = 21.50.
+2025-11-06 14:38:48,937 [INFO] Left[619]=18.0 (≤20) -> replaced with avg(21.50,22.00) = 21.75.
+2025-11-06 14:38:48,937 [INFO] Left[620]=16.0 (≤20) -> replaced with avg(21.75,22.00) = 21.88.
+2025-11-06 14:38:48,937 [INFO] Left[621]=17.0 (≤20) -> replaced with avg(21.88,22.00) = 21.94.
+2025-11-06 14:38:48,937 [INFO] Left[622]=20.0 (≤20) -> replaced with avg(21.94,22.00) = 21.97.
+2025-11-06 14:38:48,937 [INFO] Left[623]=18.0 (≤20) -> replaced with avg(21.97,22.00) = 21.98.
+2025-11-06 14:38:48,937 [INFO] Left[624]=16.0 (≤20) -> replaced with avg(21.98,22.00) = 21.99.
+2025-11-06 14:38:48,937 [INFO] Left[625]=17.0 (≤20) -> replaced with avg(21.99,22.00) = 22.00.
+2025-11-06 14:38:48,937 [INFO] Left[626]=18.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,937 [INFO] Left[627]=15.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,937 [INFO] Left[629]=18.0 (≤20) -> replaced with avg(22.00,21.00) = 21.50.
+2025-11-06 14:38:48,937 [INFO] Left[630]=17.0 (≤20) -> replaced with avg(21.50,21.00) = 21.25.
+2025-11-06 14:38:48,938 [INFO] Left[631]=18.0 (≤20) -> replaced with avg(21.25,21.00) = 21.12.
+2025-11-06 14:38:48,938 [INFO] Left[632]=16.0 (≤20) -> replaced with avg(21.12,21.00) = 21.06.
+2025-11-06 14:38:48,938 [INFO] Left[634]=20.0 (≤20) -> replaced with avg(21.00,22.00) = 21.50.
+2025-11-06 14:38:48,938 [INFO] Left[637]=19.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,938 [INFO] Left[638]=17.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,938 [INFO] Left[639]=20.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,938 [INFO] Left[640]=15.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,938 [INFO] Left[641]=16.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,938 [INFO] Left[642]=16.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,938 [INFO] Left[643]=19.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,938 [INFO] Left[645]=16.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,938 [INFO] Left[646]=18.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,938 [INFO] Left[647]=16.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,938 [INFO] Left[648]=18.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,938 [INFO] Left[649]=19.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,938 [INFO] Left[650]=19.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,938 [INFO] Left[651]=18.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,938 [INFO] Left[652]=20.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,938 [INFO] Left[653]=6.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,939 [INFO] Left[654]=18.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,939 [INFO] Left[655]=18.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,939 [INFO] Left[656]=18.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,939 [INFO] Left[657]=17.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,939 [INFO] Left[658]=16.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,939 [INFO] Left[662]=16.0 (≤20) -> replaced with avg(21.00,260.00) = 140.50.
+2025-11-06 14:38:48,939 [INFO] Left[663]=18.0 (≤20) -> replaced with avg(140.50,260.00) = 200.25.
+2025-11-06 14:38:48,939 [INFO] Left[664]=19.0 (≤20) -> replaced with avg(200.25,260.00) = 230.12.
+2025-11-06 14:38:48,939 [INFO] Left[665]=20.0 (≤20) -> replaced with avg(230.12,260.00) = 245.06.
+2025-11-06 14:38:48,939 [INFO] Left[666] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,939 [INFO] Left[667] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,939 [INFO] Left[668] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,939 [INFO] Left[669] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,939 [INFO] Left[670] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,939 [INFO] Left[671] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,939 [INFO] Left[674] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,939 [INFO] Left[676] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,939 [INFO] Left[677] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,939 [INFO] Left[678] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,939 [INFO] Left[679] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,939 [INFO] Left[681]=18.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,939 [INFO] Left[682]=18.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,939 [INFO] Left[684]=18.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,939 [INFO] Left[685]=17.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,939 [INFO] Left[686]=18.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,939 [INFO] Left[688]=20.0 (≤20) -> replaced with avg(22.00,30.00) = 26.00.
+2025-11-06 14:38:48,940 [INFO] Left[689]=16.0 (≤20) -> replaced with avg(26.00,30.00) = 28.00.
+2025-11-06 14:38:48,940 [INFO] Left[690]=16.0 (≤20) -> replaced with avg(28.00,30.00) = 29.00.
+2025-11-06 14:38:48,940 [INFO] Left[691]=16.0 (≤20) -> replaced with avg(29.00,30.00) = 29.50.
+2025-11-06 14:38:48,940 [INFO] Left[692]=20.0 (≤20) -> replaced with avg(29.50,30.00) = 29.75.
+2025-11-06 14:38:48,940 [INFO] Left[693]=20.0 (≤20) -> replaced with avg(29.75,30.00) = 29.88.
+2025-11-06 14:38:48,940 [INFO] Left[697]=15.0 (≤20) -> replaced with avg(21.00,51.00) = 36.00.
+2025-11-06 14:38:48,940 [INFO] Left[698]=18.0 (≤20) -> replaced with avg(36.00,51.00) = 43.50.
+2025-11-06 14:38:48,940 [INFO] Left[699]=20.0 (≤20) -> replaced with avg(43.50,51.00) = 47.25.
+2025-11-06 14:38:48,940 [INFO] Left[700]=17.0 (≤20) -> replaced with avg(47.25,51.00) = 49.12.
+2025-11-06 14:38:48,940 [INFO] Left[701]=20.0 (≤20) -> replaced with avg(49.12,51.00) = 50.06.
+2025-11-06 14:38:48,940 [INFO] Left[702]=19.0 (≤20) -> replaced with avg(50.06,51.00) = 50.53.
+2025-11-06 14:38:48,940 [INFO] Left[706]=16.0 (≤20) -> replaced with avg(24.00,183.00) = 103.50.
+2025-11-06 14:38:48,940 [INFO] Left[715] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,940 [INFO] Left[716] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,940 [INFO] Left[721]=19.0 (≤20) -> replaced with avg(25.00,24.00) = 24.50.
+2025-11-06 14:38:48,940 [INFO] Left[723]=18.0 (≤20) -> replaced with avg(24.00,28.00) = 26.00.
+2025-11-06 14:38:48,940 [INFO] Left[724]=17.0 (≤20) -> replaced with avg(26.00,28.00) = 27.00.
+2025-11-06 14:38:48,940 [INFO] Left[725]=15.0 (≤20) -> replaced with avg(27.00,28.00) = 27.50.
+2025-11-06 14:38:48,940 [INFO] Left[726]=18.0 (≤20) -> replaced with avg(27.50,28.00) = 27.75.
+2025-11-06 14:38:48,940 [INFO] Left[727]=17.0 (≤20) -> replaced with avg(27.75,28.00) = 27.88.
+2025-11-06 14:38:48,941 [INFO] Left[728]=16.0 (≤20) -> replaced with avg(27.88,28.00) = 27.94.
+2025-11-06 14:38:48,941 [INFO] Left[729]=18.0 (≤20) -> replaced with avg(27.94,28.00) = 27.97.
+2025-11-06 14:38:48,941 [INFO] Left[731]=17.0 (≤20) -> replaced with avg(28.00,24.00) = 26.00.
+2025-11-06 14:38:48,941 [INFO] Left[732]=18.0 (≤20) -> replaced with avg(26.00,24.00) = 25.00.
+2025-11-06 14:38:48,941 [INFO] Left[737]=13.0 (≤20) -> replaced with avg(27.00,32.00) = 29.50.
+2025-11-06 14:38:48,941 [INFO] Left[742] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,941 [INFO] Left[743] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,941 [INFO] Left[746] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,941 [INFO] Left[747] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,941 [INFO] Left[748] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,941 [INFO] Left[752] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,941 [INFO] Left[757]=11.0 (≤20) -> replaced with prev(53.00) = 53.00.
+2025-11-06 14:38:48,941 [INFO] Left[758]=15.0 (≤20) -> replaced with prev(53.00) = 53.00.
+2025-11-06 14:38:48,941 [INFO] Right[12]=12.0 (≤20) -> replaced with avg(21.00,22.00) = 21.50.
+2025-11-06 14:38:48,941 [INFO] Right[13]=20.0 (≤20) -> replaced with avg(21.50,22.00) = 21.75.
+2025-11-06 14:38:48,941 [INFO] Right[15]=16.0 (≤20) -> replaced with avg(22.00,24.00) = 23.00.
+2025-11-06 14:38:48,941 [INFO] Right[35] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,941 [INFO] Right[55] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,941 [INFO] Right[56] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,941 [INFO] Right[61] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,941 [INFO] Right[62] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,941 [INFO] Right[63] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,941 [INFO] Right[64] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,941 [INFO] Right[65] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,941 [INFO] Right[66] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,941 [INFO] Right[76] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,941 [INFO] Right[77] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,941 [INFO] Right[78] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,941 [INFO] Right[79] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,942 [INFO] Right[133]=18.0 (≤20) -> replaced with avg(25.00,21.00) = 23.00.
+2025-11-06 14:38:48,942 [INFO] Right[135] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,942 [INFO] Right[136] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,942 [INFO] Right[137] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,942 [INFO] Right[138] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,942 [INFO] Right[139] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,942 [INFO] Right[141]=18.0 (≤20) -> replaced with avg(28.00,21.00) = 24.50.
+2025-11-06 14:38:48,942 [INFO] Right[142]=16.0 (≤20) -> replaced with avg(24.50,21.00) = 22.75.
+2025-11-06 14:38:48,942 [INFO] Right[143]=18.0 (≤20) -> replaced with avg(22.75,21.00) = 21.88.
+2025-11-06 14:38:48,942 [INFO] Right[144]=18.0 (≤20) -> replaced with avg(21.88,21.00) = 21.44.
+2025-11-06 14:38:48,942 [INFO] Right[145]=17.0 (≤20) -> replaced with avg(21.44,21.00) = 21.22.
+2025-11-06 14:38:48,942 [INFO] Right[146]=15.0 (≤20) -> replaced with avg(21.22,21.00) = 21.11.
+2025-11-06 14:38:48,942 [INFO] Right[147]=15.0 (≤20) -> replaced with avg(21.11,21.00) = 21.05.
+2025-11-06 14:38:48,942 [INFO] Right[148]=13.0 (≤20) -> replaced with avg(21.05,21.00) = 21.03.
+2025-11-06 14:38:48,942 [INFO] Right[149]=14.0 (≤20) -> replaced with avg(21.03,21.00) = 21.01.
+2025-11-06 14:38:48,942 [INFO] Right[150]=15.0 (≤20) -> replaced with avg(21.01,21.00) = 21.01.
+2025-11-06 14:38:48,942 [INFO] Right[151]=13.0 (≤20) -> replaced with avg(21.01,21.00) = 21.00.
+2025-11-06 14:38:48,942 [INFO] Right[152]=16.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,942 [INFO] Right[153]=15.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,943 [INFO] Right[154]=16.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,943 [INFO] Right[155]=12.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,943 [INFO] Right[156]=14.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,943 [INFO] Right[157]=16.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,943 [INFO] Right[159]=14.0 (≤20) -> replaced with avg(21.00,24.00) = 22.50.
+2025-11-06 14:38:48,943 [INFO] Right[160]=19.0 (≤20) -> replaced with avg(22.50,24.00) = 23.25.
+2025-11-06 14:38:48,943 [INFO] Right[161]=15.0 (≤20) -> replaced with avg(23.25,24.00) = 23.62.
+2025-11-06 14:38:48,943 [INFO] Right[162]=18.0 (≤20) -> replaced with avg(23.62,24.00) = 23.81.
+2025-11-06 14:38:48,943 [INFO] Right[163]=17.0 (≤20) -> replaced with avg(23.81,24.00) = 23.91.
+2025-11-06 14:38:48,943 [INFO] Right[164]=14.0 (≤20) -> replaced with avg(23.91,24.00) = 23.95.
+2025-11-06 14:38:48,943 [INFO] Right[165]=14.0 (≤20) -> replaced with avg(23.95,24.00) = 23.98.
+2025-11-06 14:38:48,943 [INFO] Right[166]=20.0 (≤20) -> replaced with avg(23.98,24.00) = 23.99.
+2025-11-06 14:38:48,943 [INFO] Right[168]=18.0 (≤20) -> replaced with avg(24.00,21.00) = 22.50.
+2025-11-06 14:38:48,943 [INFO] Right[169]=18.0 (≤20) -> replaced with avg(22.50,21.00) = 21.75.
+2025-11-06 14:38:48,943 [INFO] Right[170]=16.0 (≤20) -> replaced with avg(21.75,21.00) = 21.38.
+2025-11-06 14:38:48,943 [INFO] Right[171]=13.0 (≤20) -> replaced with avg(21.38,21.00) = 21.19.
+2025-11-06 14:38:48,943 [INFO] Right[172]=20.0 (≤20) -> replaced with avg(21.19,21.00) = 21.09.
+2025-11-06 14:38:48,943 [INFO] Right[173]=18.0 (≤20) -> replaced with avg(21.09,21.00) = 21.05.
+2025-11-06 14:38:48,943 [INFO] Right[175]=16.0 (≤20) -> replaced with avg(21.00,22.00) = 21.50.
+2025-11-06 14:38:48,943 [INFO] Right[176]=15.0 (≤20) -> replaced with avg(21.50,22.00) = 21.75.
+2025-11-06 14:38:48,943 [INFO] Right[177]=19.0 (≤20) -> replaced with avg(21.75,22.00) = 21.88.
+2025-11-06 14:38:48,943 [INFO] Right[178]=14.0 (≤20) -> replaced with avg(21.88,22.00) = 21.94.
+2025-11-06 14:38:48,944 [INFO] Right[180]=19.0 (≤20) -> replaced with avg(22.00,26.00) = 24.00.
+2025-11-06 14:38:48,944 [INFO] Right[181]=14.0 (≤20) -> replaced with avg(24.00,26.00) = 25.00.
+2025-11-06 14:38:48,944 [INFO] Right[182]=17.0 (≤20) -> replaced with avg(25.00,26.00) = 25.50.
+2025-11-06 14:38:48,944 [INFO] Right[183]=15.0 (≤20) -> replaced with avg(25.50,26.00) = 25.75.
+2025-11-06 14:38:48,944 [INFO] Right[184]=16.0 (≤20) -> replaced with avg(25.75,26.00) = 25.88.
+2025-11-06 14:38:48,944 [INFO] Right[185]=17.0 (≤20) -> replaced with avg(25.88,26.00) = 25.94.
+2025-11-06 14:38:48,944 [INFO] Right[187]=13.0 (≤20) -> replaced with avg(26.00,28.00) = 27.00.
+2025-11-06 14:38:48,944 [INFO] Right[190]=19.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,944 [INFO] Right[194]=15.0 (≤20) -> replaced with avg(25.00,24.00) = 24.50.
+2025-11-06 14:38:48,944 [INFO] Right[195]=15.0 (≤20) -> replaced with avg(24.50,24.00) = 24.25.
+2025-11-06 14:38:48,944 [INFO] Right[196]=16.0 (≤20) -> replaced with avg(24.25,24.00) = 24.12.
+2025-11-06 14:38:48,944 [INFO] Right[197]=20.0 (≤20) -> replaced with avg(24.12,24.00) = 24.06.
+2025-11-06 14:38:48,944 [INFO] Right[198]=14.0 (≤20) -> replaced with avg(24.06,24.00) = 24.03.
+2025-11-06 14:38:48,944 [INFO] Right[199]=17.0 (≤20) -> replaced with avg(24.03,24.00) = 24.02.
+2025-11-06 14:38:48,944 [INFO] Right[200]=18.0 (≤20) -> replaced with avg(24.02,24.00) = 24.01.
+2025-11-06 14:38:48,944 [INFO] Right[201]=18.0 (≤20) -> replaced with avg(24.01,24.00) = 24.00.
+2025-11-06 14:38:48,944 [INFO] Right[202]=18.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,944 [INFO] Right[203]=14.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,944 [INFO] Right[204]=13.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,944 [INFO] Right[209]=19.0 (≤20) -> replaced with avg(21.00,25.00) = 23.00.
+2025-11-06 14:38:48,944 [INFO] Right[228]=19.0 (≤20) -> replaced with avg(23.00,22.00) = 22.50.
+2025-11-06 14:38:48,945 [INFO] Right[230]=17.0 (≤20) -> replaced with avg(22.00,26.00) = 24.00.
+2025-11-06 14:38:48,945 [INFO] Right[231]=19.0 (≤20) -> replaced with avg(24.00,26.00) = 25.00.
+2025-11-06 14:38:48,945 [INFO] Right[232]=20.0 (≤20) -> replaced with avg(25.00,26.00) = 25.50.
+2025-11-06 14:38:48,945 [INFO] Right[235]=17.0 (≤20) -> replaced with avg(22.00,25.00) = 23.50.
+2025-11-06 14:38:48,945 [INFO] Right[236]=16.0 (≤20) -> replaced with avg(23.50,25.00) = 24.25.
+2025-11-06 14:38:48,945 [INFO] Right[237]=15.0 (≤20) -> replaced with avg(24.25,25.00) = 24.62.
+2025-11-06 14:38:48,945 [INFO] Right[239]=17.0 (≤20) -> replaced with avg(25.00,26.00) = 25.50.
+2025-11-06 14:38:48,945 [INFO] Right[240]=12.0 (≤20) -> replaced with avg(25.50,26.00) = 25.75.
+2025-11-06 14:38:48,945 [INFO] Right[241]=14.0 (≤20) -> replaced with avg(25.75,26.00) = 25.88.
+2025-11-06 14:38:48,945 [INFO] Right[242]=16.0 (≤20) -> replaced with avg(25.88,26.00) = 25.94.
+2025-11-06 14:38:48,945 [INFO] Right[243]=14.0 (≤20) -> replaced with avg(25.94,26.00) = 25.97.
+2025-11-06 14:38:48,945 [INFO] Right[244]=15.0 (≤20) -> replaced with avg(25.97,26.00) = 25.98.
+2025-11-06 14:38:48,945 [INFO] Right[247]=15.0 (≤20) -> replaced with avg(30.00,30.00) = 30.00.
+2025-11-06 14:38:48,945 [INFO] Right[250]=12.0 (≤20) -> replaced with avg(35.00,24.00) = 29.50.
+2025-11-06 14:38:48,945 [INFO] Right[259] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,945 [INFO] Right[260] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,945 [INFO] Right[261] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,945 [INFO] Right[262]=14.0 (≤20) -> replaced with avg(285.00,21.00) = 153.00.
+2025-11-06 14:38:48,945 [INFO] Right[263]=15.0 (≤20) -> replaced with avg(153.00,21.00) = 87.00.
+2025-11-06 14:38:48,945 [INFO] Right[265]=17.0 (≤20) -> replaced with avg(21.00,24.00) = 22.50.
+2025-11-06 14:38:48,946 [INFO] Right[266]=18.0 (≤20) -> replaced with avg(22.50,24.00) = 23.25.
+2025-11-06 14:38:48,946 [INFO] Right[267]=20.0 (≤20) -> replaced with avg(23.25,24.00) = 23.62.
+2025-11-06 14:38:48,946 [INFO] Right[268]=16.0 (≤20) -> replaced with avg(23.62,24.00) = 23.81.
+2025-11-06 14:38:48,946 [INFO] Right[269]=16.0 (≤20) -> replaced with avg(23.81,24.00) = 23.91.
+2025-11-06 14:38:48,946 [INFO] Right[270]=14.0 (≤20) -> replaced with avg(23.91,24.00) = 23.95.
+2025-11-06 14:38:48,946 [INFO] Right[271]=14.0 (≤20) -> replaced with avg(23.95,24.00) = 23.98.
+2025-11-06 14:38:48,946 [INFO] Right[272]=14.0 (≤20) -> replaced with avg(23.98,24.00) = 23.99.
+2025-11-06 14:38:48,947 [INFO] Right[273]=13.0 (≤20) -> replaced with avg(23.99,24.00) = 23.99.
+2025-11-06 14:38:48,947 [INFO] Right[274]=18.0 (≤20) -> replaced with avg(23.99,24.00) = 24.00.
+2025-11-06 14:38:48,947 [INFO] Right[275]=16.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,947 [INFO] Right[276]=16.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,947 [INFO] Right[277]=18.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,947 [INFO] Right[278]=20.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,948 [INFO] Right[279]=20.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,948 [INFO] Right[280]=16.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,948 [INFO] Right[281]=13.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,948 [INFO] Right[282]=16.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,948 [INFO] Right[283]=15.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,948 [INFO] Right[284]=20.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,948 [INFO] Right[285]=12.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,949 [INFO] Right[286]=15.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,949 [INFO] Right[287]=19.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,949 [INFO] Right[288]=15.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,949 [INFO] Right[289]=17.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,949 [INFO] Right[290]=14.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,949 [INFO] Right[291]=18.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,949 [INFO] Right[292]=18.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,949 [INFO] Right[293]=17.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,949 [INFO] Right[294]=18.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,949 [INFO] Right[295]=20.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,950 [INFO] Right[296]=17.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,950 [INFO] Right[297]=16.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,950 [INFO] Right[298]=15.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,950 [INFO] Right[299]=15.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,950 [INFO] Right[300]=13.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,950 [INFO] Right[301]=13.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,950 [INFO] Right[302]=16.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,950 [INFO] Right[303]=12.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,950 [INFO] Right[304]=14.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,950 [INFO] Right[305]=16.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,950 [INFO] Right[306]=11.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,951 [INFO] Right[307]=19.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,951 [INFO] Right[308]=17.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,951 [INFO] Right[309]=15.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,951 [INFO] Right[310]=15.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,951 [INFO] Right[311]=14.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,951 [INFO] Right[312]=14.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,951 [INFO] Right[313]=13.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,951 [INFO] Right[314]=16.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,951 [INFO] Right[315]=17.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,951 [INFO] Right[316]=16.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,951 [INFO] Right[317]=14.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,951 [INFO] Right[318]=18.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,951 [INFO] Right[319]=13.0 (≤20) -> replaced with avg(24.00,24.00) = 24.00.
+2025-11-06 14:38:48,951 [INFO] Right[321]=18.0 (≤20) -> replaced with avg(24.00,22.00) = 23.00.
+2025-11-06 14:38:48,951 [INFO] Right[323]=18.0 (≤20) -> replaced with avg(22.00,29.00) = 25.50.
+2025-11-06 14:38:48,951 [INFO] Right[324]=17.0 (≤20) -> replaced with avg(25.50,29.00) = 27.25.
+2025-11-06 14:38:48,951 [INFO] Right[325]=15.0 (≤20) -> replaced with avg(27.25,29.00) = 28.12.
+2025-11-06 14:38:48,951 [INFO] Right[326]=16.0 (≤20) -> replaced with avg(28.12,29.00) = 28.56.
+2025-11-06 14:38:48,951 [INFO] Right[327]=19.0 (≤20) -> replaced with avg(28.56,29.00) = 28.78.
+2025-11-06 14:38:48,952 [INFO] Right[331]=15.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,952 [INFO] Right[332]=14.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,952 [INFO] Right[333]=14.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,952 [INFO] Right[334]=19.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,952 [INFO] Right[335]=18.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,952 [INFO] Right[336]=15.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,952 [INFO] Right[337]=14.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,952 [INFO] Right[338]=18.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,952 [INFO] Right[339]=14.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,952 [INFO] Right[340]=14.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,952 [INFO] Right[341]=20.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,952 [INFO] Right[342]=18.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,952 [INFO] Right[344]=19.0 (≤20) -> replaced with avg(23.00,21.00) = 22.00.
+2025-11-06 14:38:48,952 [INFO] Right[345]=18.0 (≤20) -> replaced with avg(22.00,21.00) = 21.50.
+2025-11-06 14:38:48,952 [INFO] Right[348]=20.0 (≤20) -> replaced with avg(25.00,21.00) = 23.00.
+2025-11-06 14:38:48,952 [INFO] Right[351]=19.0 (≤20) -> replaced with avg(30.00,22.00) = 26.00.
+2025-11-06 14:38:48,952 [INFO] Right[352]=17.0 (≤20) -> replaced with avg(26.00,22.00) = 24.00.
+2025-11-06 14:38:48,952 [INFO] Right[353]=19.0 (≤20) -> replaced with avg(24.00,22.00) = 23.00.
+2025-11-06 14:38:48,952 [INFO] Right[356]=16.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,952 [INFO] Right[358]=20.0 (≤20) -> replaced with avg(23.00,21.00) = 22.00.
+2025-11-06 14:38:48,952 [INFO] Right[359]=15.0 (≤20) -> replaced with avg(22.00,21.00) = 21.50.
+2025-11-06 14:38:48,952 [INFO] Right[360]=19.0 (≤20) -> replaced with avg(21.50,21.00) = 21.25.
+2025-11-06 14:38:48,953 [INFO] Right[361]=13.0 (≤20) -> replaced with avg(21.25,21.00) = 21.12.
+2025-11-06 14:38:48,953 [INFO] Right[363]=14.0 (≤20) -> replaced with avg(21.00,23.00) = 22.00.
+2025-11-06 14:38:48,953 [INFO] Right[372]=18.0 (≤20) -> replaced with avg(23.00,27.00) = 25.00.
+2025-11-06 14:38:48,953 [INFO] Right[373]=19.0 (≤20) -> replaced with avg(25.00,27.00) = 26.00.
+2025-11-06 14:38:48,953 [INFO] Right[374]=18.0 (≤20) -> replaced with avg(26.00,27.00) = 26.50.
+2025-11-06 14:38:48,953 [INFO] Right[375]=18.0 (≤20) -> replaced with avg(26.50,27.00) = 26.75.
+2025-11-06 14:38:48,953 [INFO] Right[376]=16.0 (≤20) -> replaced with avg(26.75,27.00) = 26.88.
+2025-11-06 14:38:48,953 [INFO] Right[377]=13.0 (≤20) -> replaced with avg(26.88,27.00) = 26.94.
+2025-11-06 14:38:48,953 [INFO] Right[378]=17.0 (≤20) -> replaced with avg(26.94,27.00) = 26.97.
+2025-11-06 14:38:48,953 [INFO] Right[379]=18.0 (≤20) -> replaced with avg(26.97,27.00) = 26.98.
+2025-11-06 14:38:48,953 [INFO] Right[382]=17.0 (≤20) -> replaced with avg(21.00,24.00) = 22.50.
+2025-11-06 14:38:48,953 [INFO] Right[384]=15.0 (≤20) -> replaced with avg(24.00,23.00) = 23.50.
+2025-11-06 14:38:48,953 [INFO] Right[386]=16.0 (≤20) -> replaced with avg(23.00,21.00) = 22.00.
+2025-11-06 14:38:48,953 [INFO] Right[387]=17.0 (≤20) -> replaced with avg(22.00,21.00) = 21.50.
+2025-11-06 14:38:48,953 [INFO] Right[388]=14.0 (≤20) -> replaced with avg(21.50,21.00) = 21.25.
+2025-11-06 14:38:48,953 [INFO] Right[389]=13.0 (≤20) -> replaced with avg(21.25,21.00) = 21.12.
+2025-11-06 14:38:48,953 [INFO] Right[390]=15.0 (≤20) -> replaced with avg(21.12,21.00) = 21.06.
+2025-11-06 14:38:48,953 [INFO] Right[391]=16.0 (≤20) -> replaced with avg(21.06,21.00) = 21.03.
+2025-11-06 14:38:48,953 [INFO] Right[392]=17.0 (≤20) -> replaced with avg(21.03,21.00) = 21.02.
+2025-11-06 14:38:48,953 [INFO] Right[393]=16.0 (≤20) -> replaced with avg(21.02,21.00) = 21.01.
+2025-11-06 14:38:48,954 [INFO] Right[394]=14.0 (≤20) -> replaced with avg(21.01,21.00) = 21.00.
+2025-11-06 14:38:48,954 [INFO] Right[395]=14.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,954 [INFO] Right[397]=15.0 (≤20) -> replaced with avg(21.00,23.00) = 22.00.
+2025-11-06 14:38:48,954 [INFO] Right[399]=20.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,954 [INFO] Right[400]=17.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,954 [INFO] Right[402]=16.0 (≤20) -> replaced with avg(23.00,22.00) = 22.50.
+2025-11-06 14:38:48,954 [INFO] Right[403]=15.0 (≤20) -> replaced with avg(22.50,22.00) = 22.25.
+2025-11-06 14:38:48,954 [INFO] Right[405]=15.0 (≤20) -> replaced with avg(22.00,21.00) = 21.50.
+2025-11-06 14:38:48,954 [INFO] Right[406]=20.0 (≤20) -> replaced with avg(21.50,21.00) = 21.25.
+2025-11-06 14:38:48,954 [INFO] Right[407]=13.0 (≤20) -> replaced with avg(21.25,21.00) = 21.12.
+2025-11-06 14:38:48,954 [INFO] Right[408]=13.0 (≤20) -> replaced with avg(21.12,21.00) = 21.06.
+2025-11-06 14:38:48,954 [INFO] Right[409]=17.0 (≤20) -> replaced with avg(21.06,21.00) = 21.03.
+2025-11-06 14:38:48,954 [INFO] Right[410]=17.0 (≤20) -> replaced with avg(21.03,21.00) = 21.02.
+2025-11-06 14:38:48,954 [INFO] Right[411]=15.0 (≤20) -> replaced with avg(21.02,21.00) = 21.01.
+2025-11-06 14:38:48,954 [INFO] Right[413]=14.0 (≤20) -> replaced with avg(21.00,23.00) = 22.00.
+2025-11-06 14:38:48,954 [INFO] Right[414]=17.0 (≤20) -> replaced with avg(22.00,23.00) = 22.50.
+2025-11-06 14:38:48,954 [INFO] Right[415]=15.0 (≤20) -> replaced with avg(22.50,23.00) = 22.75.
+2025-11-06 14:38:48,954 [INFO] Right[417]=14.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,955 [INFO] Right[418]=19.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,955 [INFO] Right[421]=13.0 (≤20) -> replaced with avg(28.00,23.00) = 25.50.
+2025-11-06 14:38:48,955 [INFO] Right[422]=13.0 (≤20) -> replaced with avg(25.50,23.00) = 24.25.
+2025-11-06 14:38:48,955 [INFO] Right[426]=19.0 (≤20) -> replaced with avg(25.00,26.00) = 25.50.
+2025-11-06 14:38:48,955 [INFO] Right[428]=20.0 (≤20) -> replaced with avg(26.00,21.00) = 23.50.
+2025-11-06 14:38:48,955 [INFO] Right[431]=20.0 (≤20) -> replaced with avg(23.00,22.00) = 22.50.
+2025-11-06 14:38:48,955 [INFO] Right[433]=13.0 (≤20) -> replaced with avg(22.00,21.00) = 21.50.
+2025-11-06 14:38:48,955 [INFO] Right[434]=17.0 (≤20) -> replaced with avg(21.50,21.00) = 21.25.
+2025-11-06 14:38:48,955 [INFO] Right[435]=19.0 (≤20) -> replaced with avg(21.25,21.00) = 21.12.
+2025-11-06 14:38:48,955 [INFO] Right[436]=20.0 (≤20) -> replaced with avg(21.12,21.00) = 21.06.
+2025-11-06 14:38:48,955 [INFO] Right[437]=16.0 (≤20) -> replaced with avg(21.06,21.00) = 21.03.
+2025-11-06 14:38:48,955 [INFO] Right[438]=20.0 (≤20) -> replaced with avg(21.03,21.00) = 21.02.
+2025-11-06 14:38:48,955 [INFO] Right[440]=18.0 (≤20) -> replaced with avg(21.00,26.00) = 23.50.
+2025-11-06 14:38:48,955 [INFO] Right[441]=14.0 (≤20) -> replaced with avg(23.50,26.00) = 24.75.
+2025-11-06 14:38:48,955 [INFO] Right[442]=16.0 (≤20) -> replaced with avg(24.75,26.00) = 25.38.
+2025-11-06 14:38:48,955 [INFO] Right[443]=15.0 (≤20) -> replaced with avg(25.38,26.00) = 25.69.
+2025-11-06 14:38:48,955 [INFO] Right[444]=14.0 (≤20) -> replaced with avg(25.69,26.00) = 25.84.
+2025-11-06 14:38:48,955 [INFO] Right[445]=17.0 (≤20) -> replaced with avg(25.84,26.00) = 25.92.
+2025-11-06 14:38:48,955 [INFO] Right[446]=16.0 (≤20) -> replaced with avg(25.92,26.00) = 25.96.
+2025-11-06 14:38:48,955 [INFO] Right[449]=14.0 (≤20) -> replaced with avg(126.00,24.00) = 75.00.
+2025-11-06 14:38:48,955 [INFO] Right[450]=15.0 (≤20) -> replaced with avg(75.00,24.00) = 49.50.
+2025-11-06 14:38:48,956 [INFO] Right[452]=16.0 (≤20) -> replaced with avg(24.00,26.00) = 25.00.
+2025-11-06 14:38:48,956 [INFO] Right[453]=16.0 (≤20) -> replaced with avg(25.00,26.00) = 25.50.
+2025-11-06 14:38:48,956 [INFO] Right[454]=14.0 (≤20) -> replaced with avg(25.50,26.00) = 25.75.
+2025-11-06 14:38:48,956 [INFO] Right[455]=13.0 (≤20) -> replaced with avg(25.75,26.00) = 25.88.
+2025-11-06 14:38:48,956 [INFO] Right[456]=14.0 (≤20) -> replaced with avg(25.88,26.00) = 25.94.
+2025-11-06 14:38:48,956 [INFO] Right[457]=15.0 (≤20) -> replaced with avg(25.94,26.00) = 25.97.
+2025-11-06 14:38:48,956 [INFO] Right[458]=17.0 (≤20) -> replaced with avg(25.97,26.00) = 25.98.
+2025-11-06 14:38:48,956 [INFO] Right[461] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,956 [INFO] Right[462] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,956 [INFO] Right[463] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,956 [INFO] Right[464] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,956 [INFO] Right[465] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,956 [INFO] Right[466] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,956 [INFO] Right[467] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,956 [INFO] Right[468] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,956 [INFO] Right[469] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,956 [INFO] Right[470] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,956 [INFO] Right[472]=19.0 (≤20) -> replaced with avg(22.00,25.00) = 23.50.
+2025-11-06 14:38:48,956 [INFO] Right[475]=18.0 (≤20) -> replaced with avg(26.00,24.00) = 25.00.
+2025-11-06 14:38:48,956 [INFO] Right[477]=20.0 (≤20) -> replaced with avg(24.00,21.00) = 22.50.
+2025-11-06 14:38:48,956 [INFO] Right[478]=18.0 (≤20) -> replaced with avg(22.50,21.00) = 21.75.
+2025-11-06 14:38:48,957 [INFO] Right[481]=14.0 (≤20) -> replaced with avg(24.00,21.00) = 22.50.
+2025-11-06 14:38:48,957 [INFO] Right[482]=16.0 (≤20) -> replaced with avg(22.50,21.00) = 21.75.
+2025-11-06 14:38:48,957 [INFO] Right[483]=17.0 (≤20) -> replaced with avg(21.75,21.00) = 21.38.
+2025-11-06 14:38:48,957 [INFO] Right[484]=15.0 (≤20) -> replaced with avg(21.38,21.00) = 21.19.
+2025-11-06 14:38:48,957 [INFO] Right[485]=18.0 (≤20) -> replaced with avg(21.19,21.00) = 21.09.
+2025-11-06 14:38:48,957 [INFO] Right[487]=17.0 (≤20) -> replaced with avg(21.00,29.00) = 25.00.
+2025-11-06 14:38:48,957 [INFO] Right[489]=18.0 (≤20) -> replaced with avg(29.00,25.00) = 27.00.
+2025-11-06 14:38:48,957 [INFO] Right[490]=18.0 (≤20) -> replaced with avg(27.00,25.00) = 26.00.
+2025-11-06 14:38:48,957 [INFO] Right[494]=19.0 (≤20) -> replaced with avg(23.00,24.00) = 23.50.
+2025-11-06 14:38:48,957 [INFO] Right[500]=18.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,957 [INFO] Right[501]=15.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,957 [INFO] Right[502]=12.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,957 [INFO] Right[503]=19.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,957 [INFO] Right[505]=14.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,957 [INFO] Right[506]=13.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,957 [INFO] Right[507]=15.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,957 [INFO] Right[508]=15.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,957 [INFO] Right[509]=13.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,957 [INFO] Right[510]=15.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,957 [INFO] Right[511]=17.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,958 [INFO] Right[512]=20.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,958 [INFO] Right[513]=14.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,958 [INFO] Right[514]=15.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,958 [INFO] Right[515]=12.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,958 [INFO] Right[516]=17.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,958 [INFO] Right[517]=12.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,958 [INFO] Right[518]=18.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,958 [INFO] Right[520]=15.0 (≤20) -> replaced with avg(22.00,25.00) = 23.50.
+2025-11-06 14:38:48,958 [INFO] Right[521]=16.0 (≤20) -> replaced with avg(23.50,25.00) = 24.25.
+2025-11-06 14:38:48,958 [INFO] Right[522]=16.0 (≤20) -> replaced with avg(24.25,25.00) = 24.62.
+2025-11-06 14:38:48,958 [INFO] Right[523]=19.0 (≤20) -> replaced with avg(24.62,25.00) = 24.81.
+2025-11-06 14:38:48,958 [INFO] Right[524]=15.0 (≤20) -> replaced with avg(24.81,25.00) = 24.91.
+2025-11-06 14:38:48,958 [INFO] Right[525]=15.0 (≤20) -> replaced with avg(24.91,25.00) = 24.95.
+2025-11-06 14:38:48,958 [INFO] Right[527]=16.0 (≤20) -> replaced with avg(25.00,23.00) = 24.00.
+2025-11-06 14:38:48,958 [INFO] Right[528]=16.0 (≤20) -> replaced with avg(24.00,23.00) = 23.50.
+2025-11-06 14:38:48,958 [INFO] Right[529]=20.0 (≤20) -> replaced with avg(23.50,23.00) = 23.25.
+2025-11-06 14:38:48,958 [INFO] Right[530]=18.0 (≤20) -> replaced with avg(23.25,23.00) = 23.12.
+2025-11-06 14:38:48,958 [INFO] Right[531]=16.0 (≤20) -> replaced with avg(23.12,23.00) = 23.06.
+2025-11-06 14:38:48,958 [INFO] Right[532]=13.0 (≤20) -> replaced with avg(23.06,23.00) = 23.03.
+2025-11-06 14:38:48,958 [INFO] Right[535]=20.0 (≤20) -> replaced with avg(23.00,27.00) = 25.00.
+2025-11-06 14:38:48,958 [INFO] Right[536]=17.0 (≤20) -> replaced with avg(25.00,27.00) = 26.00.
+2025-11-06 14:38:48,958 [INFO] Right[537]=16.0 (≤20) -> replaced with avg(26.00,27.00) = 26.50.
+2025-11-06 14:38:48,959 [INFO] Right[539]=11.0 (≤20) -> replaced with avg(27.00,28.00) = 27.50.
+2025-11-06 14:38:48,959 [INFO] Right[540]=15.0 (≤20) -> replaced with avg(27.50,28.00) = 27.75.
+2025-11-06 14:38:48,959 [INFO] Right[541]=14.0 (≤20) -> replaced with avg(27.75,28.00) = 27.88.
+2025-11-06 14:38:48,959 [INFO] Right[543]=18.0 (≤20) -> replaced with avg(28.00,23.00) = 25.50.
+2025-11-06 14:38:48,959 [INFO] Right[544]=20.0 (≤20) -> replaced with avg(25.50,23.00) = 24.25.
+2025-11-06 14:38:48,959 [INFO] Right[545]=20.0 (≤20) -> replaced with avg(24.25,23.00) = 23.62.
+2025-11-06 14:38:48,959 [INFO] Right[546]=18.0 (≤20) -> replaced with avg(23.62,23.00) = 23.31.
+2025-11-06 14:38:48,959 [INFO] Right[547]=18.0 (≤20) -> replaced with avg(23.31,23.00) = 23.16.
+2025-11-06 14:38:48,959 [INFO] Right[548]=17.0 (≤20) -> replaced with avg(23.16,23.00) = 23.08.
+2025-11-06 14:38:48,959 [INFO] Right[549]=14.0 (≤20) -> replaced with avg(23.08,23.00) = 23.04.
+2025-11-06 14:38:48,959 [INFO] Right[550]=17.0 (≤20) -> replaced with avg(23.04,23.00) = 23.02.
+2025-11-06 14:38:48,959 [INFO] Right[551]=15.0 (≤20) -> replaced with avg(23.02,23.00) = 23.01.
+2025-11-06 14:38:48,959 [INFO] Right[552]=17.0 (≤20) -> replaced with avg(23.01,23.00) = 23.00.
+2025-11-06 14:38:48,959 [INFO] Right[553]=17.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,959 [INFO] Right[554]=13.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,959 [INFO] Right[555]=19.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,959 [INFO] Right[556]=20.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,959 [INFO] Right[557]=18.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,959 [INFO] Right[559] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,959 [INFO] Right[560] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,960 [INFO] Right[561] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,960 [INFO] Right[562] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,960 [INFO] Right[563] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,960 [INFO] Right[564] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,960 [INFO] Right[565] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,960 [INFO] Right[566] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,960 [INFO] Right[567] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,960 [INFO] Right[569]=12.0 (≤20) -> replaced with avg(268.00,21.00) = 144.50.
+2025-11-06 14:38:48,960 [INFO] Right[570]=15.0 (≤20) -> replaced with avg(144.50,21.00) = 82.75.
+2025-11-06 14:38:48,960 [INFO] Right[571]=16.0 (≤20) -> replaced with avg(82.75,21.00) = 51.88.
+2025-11-06 14:38:48,960 [INFO] Right[572]=14.0 (≤20) -> replaced with avg(51.88,21.00) = 36.44.
+2025-11-06 14:38:48,960 [INFO] Right[573]=15.0 (≤20) -> replaced with avg(36.44,21.00) = 28.72.
+2025-11-06 14:38:48,960 [INFO] Right[574]=17.0 (≤20) -> replaced with avg(28.72,21.00) = 24.86.
+2025-11-06 14:38:48,960 [INFO] Right[575]=15.0 (≤20) -> replaced with avg(24.86,21.00) = 22.93.
+2025-11-06 14:38:48,960 [INFO] Right[576]=12.0 (≤20) -> replaced with avg(22.93,21.00) = 21.96.
+2025-11-06 14:38:48,960 [INFO] Right[577]=16.0 (≤20) -> replaced with avg(21.96,21.00) = 21.48.
+2025-11-06 14:38:48,960 [INFO] Right[578]=15.0 (≤20) -> replaced with avg(21.48,21.00) = 21.24.
+2025-11-06 14:38:48,960 [INFO] Right[579]=16.0 (≤20) -> replaced with avg(21.24,21.00) = 21.12.
+2025-11-06 14:38:48,960 [INFO] Right[581]=15.0 (≤20) -> replaced with avg(21.00,22.00) = 21.50.
+2025-11-06 14:38:48,960 [INFO] Right[582]=18.0 (≤20) -> replaced with avg(21.50,22.00) = 21.75.
+2025-11-06 14:38:48,960 [INFO] Right[583]=19.0 (≤20) -> replaced with avg(21.75,22.00) = 21.88.
+2025-11-06 14:38:48,961 [INFO] Right[584]=15.0 (≤20) -> replaced with avg(21.88,22.00) = 21.94.
+2025-11-06 14:38:48,961 [INFO] Right[585]=16.0 (≤20) -> replaced with avg(21.94,22.00) = 21.97.
+2025-11-06 14:38:48,961 [INFO] Right[586]=14.0 (≤20) -> replaced with avg(21.97,22.00) = 21.98.
+2025-11-06 14:38:48,961 [INFO] Right[587]=15.0 (≤20) -> replaced with avg(21.98,22.00) = 21.99.
+2025-11-06 14:38:48,961 [INFO] Right[588]=13.0 (≤20) -> replaced with avg(21.99,22.00) = 22.00.
+2025-11-06 14:38:48,961 [INFO] Right[589]=18.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,961 [INFO] Right[590]=17.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,961 [INFO] Right[591]=14.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,961 [INFO] Right[592]=13.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,961 [INFO] Right[593]=20.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,961 [INFO] Right[594]=17.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,961 [INFO] Right[595]=13.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,961 [INFO] Right[596]=13.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,961 [INFO] Right[597]=15.0 (≤20) -> replaced with avg(22.00,22.00) = 22.00.
+2025-11-06 14:38:48,961 [INFO] Right[599]=15.0 (≤20) -> replaced with avg(22.00,21.00) = 21.50.
+2025-11-06 14:38:48,961 [INFO] Right[601]=17.0 (≤20) -> replaced with avg(21.00,23.00) = 22.00.
+2025-11-06 14:38:48,962 [INFO] Right[602]=14.0 (≤20) -> replaced with avg(22.00,23.00) = 22.50.
+2025-11-06 14:38:48,962 [INFO] Right[603]=18.0 (≤20) -> replaced with avg(22.50,23.00) = 22.75.
+2025-11-06 14:38:48,962 [INFO] Right[604]=20.0 (≤20) -> replaced with avg(22.75,23.00) = 22.88.
+2025-11-06 14:38:48,962 [INFO] Right[605]=19.0 (≤20) -> replaced with avg(22.88,23.00) = 22.94.
+2025-11-06 14:38:48,962 [INFO] Right[606]=13.0 (≤20) -> replaced with avg(22.94,23.00) = 22.97.
+2025-11-06 14:38:48,962 [INFO] Right[607]=15.0 (≤20) -> replaced with avg(22.97,23.00) = 22.98.
+2025-11-06 14:38:48,962 [INFO] Right[608]=18.0 (≤20) -> replaced with avg(22.98,23.00) = 22.99.
+2025-11-06 14:38:48,962 [INFO] Right[609]=13.0 (≤20) -> replaced with avg(22.99,23.00) = 23.00.
+2025-11-06 14:38:48,962 [INFO] Right[610]=15.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,963 [INFO] Right[611]=14.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,963 [INFO] Right[612]=14.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,963 [INFO] Right[613]=15.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,963 [INFO] Right[614]=17.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,963 [INFO] Right[615]=16.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,963 [INFO] Right[616]=15.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,963 [INFO] Right[617]=14.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,963 [INFO] Right[618]=14.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,963 [INFO] Right[619]=15.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,963 [INFO] Right[620]=15.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,963 [INFO] Right[621]=16.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,964 [INFO] Right[622]=14.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,964 [INFO] Right[623]=15.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,964 [INFO] Right[624]=15.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,964 [INFO] Right[625]=17.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,964 [INFO] Right[626]=14.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,964 [INFO] Right[627]=17.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,964 [INFO] Right[628]=15.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,964 [INFO] Right[629]=13.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,964 [INFO] Right[630]=12.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,964 [INFO] Right[631]=17.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,964 [INFO] Right[632]=15.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,964 [INFO] Right[633]=15.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,964 [INFO] Right[634]=14.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,964 [INFO] Right[635]=16.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,964 [INFO] Right[636]=18.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,964 [INFO] Right[637]=20.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,964 [INFO] Right[638]=16.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,965 [INFO] Right[640]=14.0 (≤20) -> replaced with avg(23.00,26.00) = 24.50.
+2025-11-06 14:38:48,965 [INFO] Right[641]=15.0 (≤20) -> replaced with avg(24.50,26.00) = 25.25.
+2025-11-06 14:38:48,965 [INFO] Right[642]=15.0 (≤20) -> replaced with avg(25.25,26.00) = 25.62.
+2025-11-06 14:38:48,965 [INFO] Right[643]=14.0 (≤20) -> replaced with avg(25.62,26.00) = 25.81.
+2025-11-06 14:38:48,965 [INFO] Right[644]=13.0 (≤20) -> replaced with avg(25.81,26.00) = 25.91.
+2025-11-06 14:38:48,965 [INFO] Right[645]=14.0 (≤20) -> replaced with avg(25.91,26.00) = 25.95.
+2025-11-06 14:38:48,965 [INFO] Right[646]=18.0 (≤20) -> replaced with avg(25.95,26.00) = 25.98.
+2025-11-06 14:38:48,965 [INFO] Right[647]=17.0 (≤20) -> replaced with avg(25.98,26.00) = 25.99.
+2025-11-06 14:38:48,965 [INFO] Right[648]=13.0 (≤20) -> replaced with avg(25.99,26.00) = 25.99.
+2025-11-06 14:38:48,965 [INFO] Right[649]=16.0 (≤20) -> replaced with avg(25.99,26.00) = 26.00.
+2025-11-06 14:38:48,965 [INFO] Right[650]=18.0 (≤20) -> replaced with avg(26.00,26.00) = 26.00.
+2025-11-06 14:38:48,965 [INFO] Right[651]=13.0 (≤20) -> replaced with avg(26.00,26.00) = 26.00.
+2025-11-06 14:38:48,966 [INFO] Right[652]=14.0 (≤20) -> replaced with avg(26.00,26.00) = 26.00.
+2025-11-06 14:38:48,966 [INFO] Right[653]=18.0 (≤20) -> replaced with avg(26.00,26.00) = 26.00.
+2025-11-06 14:38:48,966 [INFO] Right[654]=15.0 (≤20) -> replaced with avg(26.00,26.00) = 26.00.
+2025-11-06 14:38:48,966 [INFO] Right[655]=15.0 (≤20) -> replaced with avg(26.00,26.00) = 26.00.
+2025-11-06 14:38:48,966 [INFO] Right[656]=17.0 (≤20) -> replaced with avg(26.00,26.00) = 26.00.
+2025-11-06 14:38:48,966 [INFO] Right[657]=15.0 (≤20) -> replaced with avg(26.00,26.00) = 26.00.
+2025-11-06 14:38:48,966 [INFO] Right[658]=14.0 (≤20) -> replaced with avg(26.00,26.00) = 26.00.
+2025-11-06 14:38:48,966 [INFO] Right[659]=19.0 (≤20) -> replaced with avg(26.00,26.00) = 26.00.
+2025-11-06 14:38:48,966 [INFO] Right[660]=13.0 (≤20) -> replaced with avg(26.00,26.00) = 26.00.
+2025-11-06 14:38:48,966 [INFO] Right[661]=15.0 (≤20) -> replaced with avg(26.00,26.00) = 26.00.
+2025-11-06 14:38:48,966 [INFO] Right[662]=16.0 (≤20) -> replaced with avg(26.00,26.00) = 26.00.
+2025-11-06 14:38:48,966 [INFO] Right[663]=12.0 (≤20) -> replaced with avg(26.00,26.00) = 26.00.
+2025-11-06 14:38:48,966 [INFO] Right[664]=14.0 (≤20) -> replaced with avg(26.00,26.00) = 26.00.
+2025-11-06 14:38:48,966 [INFO] Right[666] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,966 [INFO] Right[667] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,966 [INFO] Right[680]=15.0 (≤20) -> replaced with avg(89.00,25.00) = 57.00.
+2025-11-06 14:38:48,966 [INFO] Right[681]=15.0 (≤20) -> replaced with avg(57.00,25.00) = 41.00.
+2025-11-06 14:38:48,966 [INFO] Right[682]=14.0 (≤20) -> replaced with avg(41.00,25.00) = 33.00.
+2025-11-06 14:38:48,967 [INFO] Right[683]=14.0 (≤20) -> replaced with avg(33.00,25.00) = 29.00.
+2025-11-06 14:38:48,967 [INFO] Right[684]=16.0 (≤20) -> replaced with avg(29.00,25.00) = 27.00.
+2025-11-06 14:38:48,967 [INFO] Right[685]=11.0 (≤20) -> replaced with avg(27.00,25.00) = 26.00.
+2025-11-06 14:38:48,967 [INFO] Right[686]=14.0 (≤20) -> replaced with avg(26.00,25.00) = 25.50.
+2025-11-06 14:38:48,967 [INFO] Right[687]=17.0 (≤20) -> replaced with avg(25.50,25.00) = 25.25.
+2025-11-06 14:38:48,967 [INFO] Right[688]=13.0 (≤20) -> replaced with avg(25.25,25.00) = 25.12.
+2025-11-06 14:38:48,967 [INFO] Right[689]=16.0 (≤20) -> replaced with avg(25.12,25.00) = 25.06.
+2025-11-06 14:38:48,967 [INFO] Right[690]=18.0 (≤20) -> replaced with avg(25.06,25.00) = 25.03.
+2025-11-06 14:38:48,967 [INFO] Right[691]=16.0 (≤20) -> replaced with avg(25.03,25.00) = 25.02.
+2025-11-06 14:38:48,967 [INFO] Right[692]=14.0 (≤20) -> replaced with avg(25.02,25.00) = 25.01.
+2025-11-06 14:38:48,967 [INFO] Right[695]=16.0 (≤20) -> replaced with avg(24.00,25.00) = 24.50.
+2025-11-06 14:38:48,967 [INFO] Right[697]=16.0 (≤20) -> replaced with avg(25.00,21.00) = 23.00.
+2025-11-06 14:38:48,967 [INFO] Right[698]=17.0 (≤20) -> replaced with avg(23.00,21.00) = 22.00.
+2025-11-06 14:38:48,967 [INFO] Right[700]=16.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,967 [INFO] Right[703]=19.0 (≤20) -> replaced with avg(22.00,23.00) = 22.50.
+2025-11-06 14:38:48,967 [INFO] Right[704]=15.0 (≤20) -> replaced with avg(22.50,23.00) = 22.75.
+2025-11-06 14:38:48,967 [INFO] Right[706]=16.0 (≤20) -> replaced with avg(23.00,257.00) = 140.00.
+2025-11-06 14:38:48,967 [INFO] Right[709] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,968 [INFO] Right[710] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,968 [INFO] Right[711] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,968 [INFO] Right[712] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,968 [INFO] Right[715] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,968 [INFO] Right[717]=13.0 (≤20) -> replaced with avg(176.00,23.00) = 99.50.
+2025-11-06 14:38:48,968 [INFO] Right[719]=18.0 (≤20) -> replaced with avg(23.00,23.00) = 23.00.
+2025-11-06 14:38:48,968 [INFO] Right[721]=16.0 (≤20) -> replaced with avg(23.00,21.00) = 22.00.
+2025-11-06 14:38:48,968 [INFO] Right[722]=16.0 (≤20) -> replaced with avg(22.00,21.00) = 21.50.
+2025-11-06 14:38:48,968 [INFO] Right[723]=14.0 (≤20) -> replaced with avg(21.50,21.00) = 21.25.
+2025-11-06 14:38:48,968 [INFO] Right[724]=17.0 (≤20) -> replaced with avg(21.25,21.00) = 21.12.
+2025-11-06 14:38:48,968 [INFO] Right[725]=15.0 (≤20) -> replaced with avg(21.12,21.00) = 21.06.
+2025-11-06 14:38:48,968 [INFO] Right[726]=12.0 (≤20) -> replaced with avg(21.06,21.00) = 21.03.
+2025-11-06 14:38:48,968 [INFO] Right[727]=15.0 (≤20) -> replaced with avg(21.03,21.00) = 21.02.
+2025-11-06 14:38:48,968 [INFO] Right[728]=15.0 (≤20) -> replaced with avg(21.02,21.00) = 21.01.
+2025-11-06 14:38:48,968 [INFO] Right[729]=17.0 (≤20) -> replaced with avg(21.01,21.00) = 21.00.
+2025-11-06 14:38:48,968 [INFO] Right[730]=17.0 (≤20) -> replaced with avg(21.00,21.00) = 21.00.
+2025-11-06 14:38:48,968 [INFO] Right[733]=15.0 (≤20) -> replaced with avg(21.00,22.00) = 21.50.
+2025-11-06 14:38:48,968 [INFO] Right[734]=17.0 (≤20) -> replaced with avg(21.50,22.00) = 21.75.
+2025-11-06 14:38:48,968 [INFO] Right[735]=14.0 (≤20) -> replaced with avg(21.75,22.00) = 21.88.
+2025-11-06 14:38:48,968 [INFO] Right[736]=20.0 (≤20) -> replaced with avg(21.88,22.00) = 21.94.
+2025-11-06 14:38:48,968 [INFO] Right[737]=18.0 (≤20) -> replaced with avg(21.94,22.00) = 21.97.
+2025-11-06 14:38:48,968 [INFO] Right[740] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,968 [INFO] Right[741] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,968 [INFO] Right[742] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,969 [INFO] Right[743] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,969 [INFO] Right[745] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,969 [INFO] Right[746] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,969 [INFO] Right[747] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,969 [INFO] Right[748] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,969 [INFO] Right[750] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,969 [INFO] Right[751] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,969 [INFO] Right[752] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,969 [INFO] Right[753] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,969 [INFO] Right[754] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,969 [INFO] Right[755] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,969 [INFO] Right[756] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,969 [INFO] Right[757] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,969 [INFO] Right[758] empty -> replaced with max (285.0).
+2025-11-06 14:38:48,970 [INFO] Dropped columns: Course, HDOP, Satellites, BatteryLevel, InsidePrivacyArea
+2025-11-06 14:38:48,973 [INFO] [DONE] Saved cleaned CSV: exp97_route5_obs.csv (960 replacements).
+2025-11-06 14:38:49,013 [INFO] 📊 HTML report created: D:\summer-of-research\STAI safety score\OBS peaks\assets\html\exp97_route5_obs_power2.html
+2025-11-06 14:38:49,050 [INFO] 📊 HTML report created: D:\summer-of-research\STAI safety score\OBS peaks\assets\html\exp97_route5_obs_power3.html
+2025-11-06 14:38:49,050 [INFO] Finished processing exp97_route5_obs.csv
+

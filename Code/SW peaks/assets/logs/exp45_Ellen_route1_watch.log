@@ -1,0 +1,36 @@
+[2025-11-06 15:38:10] === Processing exp45_Ellen_route1_watch.csv ===
+[2025-11-06 15:38:10] [INFO] Loaded 590 rows from exp45_Ellen_route1_watch.csv
+[2025-11-06 15:38:10] [INFO] Starting window = 5s
+[2025-11-06 15:38:10] [INFO] Computed 118 windows (5s).
+[2025-11-06 15:38:10] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\5s\exp45_Ellen_route1_watch_5s_features.csv
+[2025-11-06 15:38:10] [INFO] Saved chart: exp45_Ellen_route1_watch_5s_power2.html
+[2025-11-06 15:38:10] [INFO] Saved chart: exp45_Ellen_route1_watch_5s_power3.html
+[2025-11-06 15:38:10] [INFO] Starting window = 10s
+[2025-11-06 15:38:10] [INFO] Computed 59 windows (10s).
+[2025-11-06 15:38:10] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\10s\exp45_Ellen_route1_watch_10s_features.csv
+[2025-11-06 15:38:10] [INFO] Saved chart: exp45_Ellen_route1_watch_10s_power2.html
+[2025-11-06 15:38:10] [INFO] Saved chart: exp45_Ellen_route1_watch_10s_power3.html
+[2025-11-06 15:38:10] [INFO] Starting window = 15s
+[2025-11-06 15:38:10] [INFO] Computed 40 windows (15s).
+[2025-11-06 15:38:10] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\15s\exp45_Ellen_route1_watch_15s_features.csv
+[2025-11-06 15:38:10] [INFO] Saved chart: exp45_Ellen_route1_watch_15s_power2.html
+[2025-11-06 15:38:10] [INFO] Saved chart: exp45_Ellen_route1_watch_15s_power3.html
+[2025-11-06 15:38:10] [SUCCESS] Completed exp45_Ellen_route1_watch.csv
+[2025-11-06 15:39:03] === Processing exp45_Ellen_route1_watch.csv ===
+[2025-11-06 15:39:03] [INFO] Loaded 590 rows from exp45_Ellen_route1_watch.csv
+[2025-11-06 15:39:03] [INFO] Starting window = 5s
+[2025-11-06 15:39:03] [INFO] Computed 118 windows (5s).
+[2025-11-06 15:39:03] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\5s\exp45_Ellen_route1_watch_5s_features.csv
+[2025-11-06 15:39:03] [INFO] Saved chart: exp45_Ellen_route1_watch_5s_power2.html
+[2025-11-06 15:39:03] [INFO] Saved chart: exp45_Ellen_route1_watch_5s_power3.html
+[2025-11-06 15:39:03] [INFO] Starting window = 10s
+[2025-11-06 15:39:03] [INFO] Computed 59 windows (10s).
+[2025-11-06 15:39:03] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\10s\exp45_Ellen_route1_watch_10s_features.csv
+[2025-11-06 15:39:03] [INFO] Saved chart: exp45_Ellen_route1_watch_10s_power2.html
+[2025-11-06 15:39:03] [INFO] Saved chart: exp45_Ellen_route1_watch_10s_power3.html
+[2025-11-06 15:39:03] [INFO] Starting window = 15s
+[2025-11-06 15:39:03] [INFO] Computed 40 windows (15s).
+[2025-11-06 15:39:03] [INFO] Saved CSV: D:\summer-of-research\STAI safety score\SW peaks\assets\csv\15s\exp45_Ellen_route1_watch_15s_features.csv
+[2025-11-06 15:39:04] [INFO] Saved chart: exp45_Ellen_route1_watch_15s_power2.html
+[2025-11-06 15:39:04] [INFO] Saved chart: exp45_Ellen_route1_watch_15s_power3.html
+[2025-11-06 15:39:04] [SUCCESS] Completed exp45_Ellen_route1_watch.csv

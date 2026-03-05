@@ -1,0 +1,4 @@
+Submission_timestamp,Experience_level,Experience_group,Stress_level,Route_number,Experiment_id,Gender,Age_group,Name,4[Calmness],4[Tension],4[Upset],4[Relaxation],4[Contentment],4[Worry],21[Calmness],21[Tension],21[Upset],21[Relaxation],21[Contentment],21[Worry],Before_exp,After_exp
+31-07-2025 15:09:00,3,not_experienced,no_change,1,10,Male,18-24,Alex,1,1,1,1,1,1,1,1,1,1,1,1,1.0,1.0
+06-08-2025 16:43:00,3,not_experienced,no_change,5,39,Female,18-24,Jingyi,3,2,1,3,3,1,3,3,1,3,2,1,2.17,2.17
+07-08-2025 16:20:00,3,not_experienced,no_change,3,22,Male,18-24,Alex (OBS),3,2,2,3,3,2,3,2,2,3,3,2,2.5,2.5

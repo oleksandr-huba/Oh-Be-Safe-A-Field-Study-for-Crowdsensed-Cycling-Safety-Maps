@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_647adbb362944726de2edbeb952962d3 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_647adbb362944726de2edbeb952962d3" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_647adbb362944726de2edbeb952962d3 = L.map(
+                "map_647adbb362944726de2edbeb952962d3",
+                {
+                    center: [49.897121776470584, 10.890062935294118],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 17,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_cded9c39bcc6e71b0a991bd7c3bc0966 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_cded9c39bcc6e71b0a991bd7c3bc0966.addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+            var circle_906bfdab77697891bf89e5eb9bd1c80c = L.circle(
+                [49.8932556, 10.8863654],
+                {"bubblingMouseEvents": true, "color": "#FFA07A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFA07A", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_dde6883c16a0addc7dabf5ea9643e092 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_2182f0e1d1f746a02e1b2d62247feb64 = $(`<div id="html_2182f0e1d1f746a02e1b2d62247feb64" style="width: 100.0%; height: 100.0%;"><div><b style='color:red'>unsafe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:35:47</td><td></td><td>145.0</td><td>1.00</td></tr></table></div></div>`)[0];
+                popup_dde6883c16a0addc7dabf5ea9643e092.setContent(html_2182f0e1d1f746a02e1b2d62247feb64);
+            
+        
+
+        circle_906bfdab77697891bf89e5eb9bd1c80c.bindPopup(popup_dde6883c16a0addc7dabf5ea9643e092)
+        ;
+
+        
+    
+    
+            var circle_4e15efd9ca939c6b04448092833f89c1 = L.circle(
+                [49.8929887, 10.8866684],
+                {"bubblingMouseEvents": true, "color": "#FFA07A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFA07A", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_c7e772fdcf536fa3c511690f63c9d55b = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_512c33fa126bd814a9ca5ee9a5c74ef0 = $(`<div id="html_512c33fa126bd814a9ca5ee9a5c74ef0" style="width: 100.0%; height: 100.0%;"><div><b style='color:red'>unsafe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:35:37</td><td>119.0</td><td>87.0</td><td>3.40</td></tr></table></div></div>`)[0];
+                popup_c7e772fdcf536fa3c511690f63c9d55b.setContent(html_512c33fa126bd814a9ca5ee9a5c74ef0);
+            
+        
+
+        circle_4e15efd9ca939c6b04448092833f89c1.bindPopup(popup_c7e772fdcf536fa3c511690f63c9d55b)
+        ;
+
+        
+    
+    
+            var circle_8bd7183001da9c851b70fbb6ced41069 = L.circle(
+                [49.8925771625, 10.886888725],
+                {"bubblingMouseEvents": true, "color": "#FFA07A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFA07A", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_aee9285c6518e009114fcf75b2aa4189 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_f544eb4e09b9e8973333843dd2984cf9 = $(`<div id="html_f544eb4e09b9e8973333843dd2984cf9" style="width: 100.0%; height: 100.0%;"><div><b style='color:red'>unsafe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:35:30</td><td></td><td>67.0</td><td>6.84</td></tr><tr><td>2025-07-31 13:35:27</td><td>120.0</td><td>108.0</td><td>8.03</td></tr><tr><td>2025-07-31 13:35:28</td><td></td><td>78.0</td><td>7.78</td></tr><tr><td>2025-07-31 13:35:24</td><td></td><td>121.0</td><td>7.58</td></tr><tr><td>2025-07-31 13:35:21</td><td></td><td>100.0</td><td>6.80</td></tr><tr><td>2025-07-31 13:35:21</td><td></td><td>100.0</td><td>6.80</td></tr><tr><td>2025-07-31 13:35:18</td><td></td><td>107.0</td><td>5.44</td></tr><tr><td>2025-07-31 13:35:16</td><td></td><td>119.0</td><td>4.57</td></tr></table></div></div>`)[0];
+                popup_aee9285c6518e009114fcf75b2aa4189.setContent(html_f544eb4e09b9e8973333843dd2984cf9);
+            
+        
+
+        circle_8bd7183001da9c851b70fbb6ced41069.bindPopup(popup_aee9285c6518e009114fcf75b2aa4189)
+        ;
+
+        
+    
+    
+            var circle_e2b6542f7e9ddce852667c7e9d5d4019 = L.circle(
+                [49.8921627, 10.8876104],
+                {"bubblingMouseEvents": true, "color": "#FFA07A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFA07A", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_a71452c8019579c81f3422d752f2445d = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_18a3235c48deff4e487d8afd52840971 = $(`<div id="html_18a3235c48deff4e487d8afd52840971" style="width: 100.0%; height: 100.0%;"><div><b style='color:red'>unsafe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:35:09</td><td></td><td>129.0</td><td>1.30</td></tr></table></div></div>`)[0];
+                popup_a71452c8019579c81f3422d752f2445d.setContent(html_18a3235c48deff4e487d8afd52840971);
+            
+        
+
+        circle_e2b6542f7e9ddce852667c7e9d5d4019.bindPopup(popup_a71452c8019579c81f3422d752f2445d)
+        ;
+
+        
+    
+    
+            var circle_a7ddf94de271b829725fcc30b88a7693 = L.circle(
+                [49.892216, 10.8889603],
+                {"bubblingMouseEvents": true, "color": "#FFA07A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFA07A", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_8d2e0da5143676634f53274974ddfc31 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_348a04ccf6013f170cd3d8be1e24ee2e = $(`<div id="html_348a04ccf6013f170cd3d8be1e24ee2e" style="width: 100.0%; height: 100.0%;"><div><b style='color:red'>unsafe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:34:44</td><td></td><td>117.0</td><td>-5.90</td></tr></table></div></div>`)[0];
+                popup_8d2e0da5143676634f53274974ddfc31.setContent(html_348a04ccf6013f170cd3d8be1e24ee2e);
+            
+        
+
+        circle_a7ddf94de271b829725fcc30b88a7693.bindPopup(popup_8d2e0da5143676634f53274974ddfc31)
+        ;
+
+        
+    
+    
+            var circle_2ba09a8eee08188c805a739ff0edb0b9 = L.circle(
+                [49.8921296, 10.8917881],
+                {"bubblingMouseEvents": true, "color": "#90EE90", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#90EE90", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_3a82d2ae8911e92a836982ea8ba45ef3 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_3619170434a597739b7bea62fb3f89ed = $(`<div id="html_3619170434a597739b7bea62fb3f89ed" style="width: 100.0%; height: 100.0%;"><div><b style='color:green'>safe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:33:25</td><td>273.0</td><td>156.0</td><td>-4.00</td></tr></table></div></div>`)[0];
+                popup_3a82d2ae8911e92a836982ea8ba45ef3.setContent(html_3619170434a597739b7bea62fb3f89ed);
+            
+        
+
+        circle_2ba09a8eee08188c805a739ff0edb0b9.bindPopup(popup_3a82d2ae8911e92a836982ea8ba45ef3)
+        ;
+
+        
+    
+    
+            var circle_4e40a16ed202ac70e6c616f22443abf2 = L.circle(
+                [49.8920718, 10.8921775],
+                {"bubblingMouseEvents": true, "color": "#FFA07A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFA07A", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_f315af0cd15ef1fae1a9ab699e882074 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_5f58ffa65de0980b4a371a9cbd05cb1e = $(`<div id="html_5f58ffa65de0980b4a371a9cbd05cb1e" style="width: 100.0%; height: 100.0%;"><div><b style='color:red'>unsafe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:33:17</td><td></td><td>148.0</td><td>0.90</td></tr></table></div></div>`)[0];
+                popup_f315af0cd15ef1fae1a9ab699e882074.setContent(html_5f58ffa65de0980b4a371a9cbd05cb1e);
+            
+        
+
+        circle_4e40a16ed202ac70e6c616f22443abf2.bindPopup(popup_f315af0cd15ef1fae1a9ab699e882074)
+        ;
+
+        
+    
+    
+            var circle_f34ea470c1bb8d9d7e68856438f5fec9 = L.circle(
+                [49.8930398, 10.8928175],
+                {"bubblingMouseEvents": true, "color": "#90EE90", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#90EE90", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_583c8f96aafced84477005ff7abf4e2c = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_dfb591a7d7287602fd89a55d09bffffa = $(`<div id="html_dfb591a7d7287602fd89a55d09bffffa" style="width: 100.0%; height: 100.0%;"><div><b style='color:green'>safe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:32:47</td><td>214.0</td><td>163.0</td><td>1.20</td></tr></table></div></div>`)[0];
+                popup_583c8f96aafced84477005ff7abf4e2c.setContent(html_dfb591a7d7287602fd89a55d09bffffa);
+            
+        
+
+        circle_f34ea470c1bb8d9d7e68856438f5fec9.bindPopup(popup_583c8f96aafced84477005ff7abf4e2c)
+        ;
+
+        
+    
+    
+            var circle_6a45047ddafe4bbb4f3587756542e804 = L.circle(
+                [49.8940333, 10.8934342],
+                {"bubblingMouseEvents": true, "color": "#90EE90", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#90EE90", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_aba4b98fe2210381fc711a05c6a6486c = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_3ee413800defdc5b9cc67bea56c8d25d = $(`<div id="html_3ee413800defdc5b9cc67bea56c8d25d" style="width: 100.0%; height: 100.0%;"><div><b style='color:green'>safe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:32:06</td><td>273.0</td><td>186.0</td><td>-6.30</td></tr></table></div></div>`)[0];
+                popup_aba4b98fe2210381fc711a05c6a6486c.setContent(html_3ee413800defdc5b9cc67bea56c8d25d);
+            
+        
+
+        circle_6a45047ddafe4bbb4f3587756542e804.bindPopup(popup_aba4b98fe2210381fc711a05c6a6486c)
+        ;
+
+        
+    
+    
+            var circle_49eacb68f1d6b0e2037c516b95796d99 = L.circle(
+                [49.8944293, 10.8933969],
+                {"bubblingMouseEvents": true, "color": "#90EE90", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#90EE90", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_de54c09e0f3d80fd3422a318cfbc56db = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_c132dbbe2fb5556cc2e96b55538afd7e = $(`<div id="html_c132dbbe2fb5556cc2e96b55538afd7e" style="width: 100.0%; height: 100.0%;"><div><b style='color:green'>safe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:31:52</td><td>193.0</td><td>176.0</td><td>2.00</td></tr></table></div></div>`)[0];
+                popup_de54c09e0f3d80fd3422a318cfbc56db.setContent(html_c132dbbe2fb5556cc2e96b55538afd7e);
+            
+        
+
+        circle_49eacb68f1d6b0e2037c516b95796d99.bindPopup(popup_de54c09e0f3d80fd3422a318cfbc56db)
+        ;
+
+        
+    
+    
+            var circle_048b3f82fb0a60e5f9e712637c471fae = L.circle(
+                [49.8964039, 10.894217],
+                {"bubblingMouseEvents": true, "color": "#90EE90", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#90EE90", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_12f2a5604739e5ef3dae373e6f5b9b1a = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_c6cb08e916b4a6d32144a01f2516d9a2 = $(`<div id="html_c6cb08e916b4a6d32144a01f2516d9a2" style="width: 100.0%; height: 100.0%;"><div><b style='color:green'>safe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:30:51</td><td>265.0</td><td>165.0</td><td>2.90</td></tr></table></div></div>`)[0];
+                popup_12f2a5604739e5ef3dae373e6f5b9b1a.setContent(html_c6cb08e916b4a6d32144a01f2516d9a2);
+            
+        
+
+        circle_048b3f82fb0a60e5f9e712637c471fae.bindPopup(popup_12f2a5604739e5ef3dae373e6f5b9b1a)
+        ;
+
+        
+    
+    
+            var circle_47af77d594776d262b6eb52571207813 = L.circle(
+                [49.89664625, 10.89432435],
+                {"bubblingMouseEvents": true, "color": "#FFA07A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFA07A", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_eed6208630d66f113fa0ad03e1511cf6 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_52e87f8bc86950545a073acc6f4f0261 = $(`<div id="html_52e87f8bc86950545a073acc6f4f0261" style="width: 100.0%; height: 100.0%;"><div><b style='color:red'>unsafe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:30:45</td><td></td><td>108.0</td><td>5.50</td></tr><tr><td>2025-07-31 13:30:40</td><td></td><td>139.0</td><td>9.00</td></tr></table></div></div>`)[0];
+                popup_eed6208630d66f113fa0ad03e1511cf6.setContent(html_52e87f8bc86950545a073acc6f4f0261);
+            
+        
+
+        circle_47af77d594776d262b6eb52571207813.bindPopup(popup_eed6208630d66f113fa0ad03e1511cf6)
+        ;
+
+        
+    
+    
+            var circle_d9e1b0e2e34dc10f1d21458f658c6592 = L.circle(
+                [49.8969061, 10.8944236],
+                {"bubblingMouseEvents": true, "color": "#90EE90", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#90EE90", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_88847ef5dbee903c83c3eca2347afe6d = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_3ca1555ca0f19073749806fb76fadad6 = $(`<div id="html_3ca1555ca0f19073749806fb76fadad6" style="width: 100.0%; height: 100.0%;"><div><b style='color:green'>safe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:30:34</td><td></td><td>156.0</td><td>11.20</td></tr></table></div></div>`)[0];
+                popup_88847ef5dbee903c83c3eca2347afe6d.setContent(html_3ca1555ca0f19073749806fb76fadad6);
+            
+        
+
+        circle_d9e1b0e2e34dc10f1d21458f658c6592.bindPopup(popup_88847ef5dbee903c83c3eca2347afe6d)
+        ;
+
+        
+    
+    
+            var circle_e37d740569c9ac0df719bc72d2af7658 = L.circle(
+                [49.8971476, 10.8944688],
+                {"bubblingMouseEvents": true, "color": "#90EE90", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#90EE90", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_4595b5a62c93de0220e3c8992c5a560a = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_44c9b79a6a8861f5180c0b09c9d1b6a5 = $(`<div id="html_44c9b79a6a8861f5180c0b09c9d1b6a5" style="width: 100.0%; height: 100.0%;"><div><b style='color:green'>safe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:30:24</td><td></td><td>202.0</td><td>0.70</td></tr></table></div></div>`)[0];
+                popup_4595b5a62c93de0220e3c8992c5a560a.setContent(html_44c9b79a6a8861f5180c0b09c9d1b6a5);
+            
+        
+
+        circle_e37d740569c9ac0df719bc72d2af7658.bindPopup(popup_4595b5a62c93de0220e3c8992c5a560a)
+        ;
+
+        
+    
+    
+            var circle_acd5a4728f41d88b223e30a00b546d11 = L.circle(
+                [49.8983745, 10.8957633],
+                {"bubblingMouseEvents": true, "color": "#FFA07A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFA07A", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_749268ba8d18ab5492932a5179d165ed = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_d08b54d0b2948e4e0e2b258334cab89d = $(`<div id="html_d08b54d0b2948e4e0e2b258334cab89d" style="width: 100.0%; height: 100.0%;"><div><b style='color:red'>unsafe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:29:40</td><td>49.0</td><td>205.0</td><td>-2.70</td></tr></table></div></div>`)[0];
+                popup_749268ba8d18ab5492932a5179d165ed.setContent(html_d08b54d0b2948e4e0e2b258334cab89d);
+            
+        
+
+        circle_acd5a4728f41d88b223e30a00b546d11.bindPopup(popup_749268ba8d18ab5492932a5179d165ed)
+        ;
+
+        
+    
+    
+            var circle_c41006171002a7dc2987b7a6187db0f1 = L.circle(
+                [49.8994619, 10.8973263],
+                {"bubblingMouseEvents": true, "color": "#FFA07A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFA07A", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_8dba2e477cfaa842653c9cf1c6424225 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_51d3272e767eef3b621f184bf81439de = $(`<div id="html_51d3272e767eef3b621f184bf81439de" style="width: 100.0%; height: 100.0%;"><div><b style='color:red'>unsafe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:28:55</td><td>143.0</td><td>146.0</td><td>6.30</td></tr></table></div></div>`)[0];
+                popup_8dba2e477cfaa842653c9cf1c6424225.setContent(html_51d3272e767eef3b621f184bf81439de);
+            
+        
+
+        circle_c41006171002a7dc2987b7a6187db0f1.bindPopup(popup_8dba2e477cfaa842653c9cf1c6424225)
+        ;
+
+        
+    
+    
+            var circle_01cadfe459d4cbe94ab6905865d330c2 = L.circle(
+                [49.9002538, 10.8979601],
+                {"bubblingMouseEvents": true, "color": "#FFA07A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFA07A", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_9cfb81c67781e68126449863f7bd71e3 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_1b6efafab2c0bbf9acf38a60629158e0 = $(`<div id="html_1b6efafab2c0bbf9acf38a60629158e0" style="width: 100.0%; height: 100.0%;"><div><b style='color:red'>unsafe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:28:26</td><td>84.0</td><td>143.0</td><td>-1.30</td></tr></table></div></div>`)[0];
+                popup_9cfb81c67781e68126449863f7bd71e3.setContent(html_1b6efafab2c0bbf9acf38a60629158e0);
+            
+        
+
+        circle_01cadfe459d4cbe94ab6905865d330c2.bindPopup(popup_9cfb81c67781e68126449863f7bd71e3)
+        ;
+
+        
+    
+    
+            var circle_22e6f170e2650c8bc10736df66560501 = L.circle(
+                [49.9009921, 10.8977482],
+                {"bubblingMouseEvents": true, "color": "#FFA07A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFA07A", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_2642aa47fbd42d1fe74fdbf2dead3866 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_ad9dca1413bae0b270aa5a2c29b82cdb = $(`<div id="html_ad9dca1413bae0b270aa5a2c29b82cdb" style="width: 100.0%; height: 100.0%;"><div><b style='color:red'>unsafe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:27:56</td><td></td><td>45.0</td><td>-1.10</td></tr></table></div></div>`)[0];
+                popup_2642aa47fbd42d1fe74fdbf2dead3866.setContent(html_ad9dca1413bae0b270aa5a2c29b82cdb);
+            
+        
+
+        circle_22e6f170e2650c8bc10736df66560501.bindPopup(popup_2642aa47fbd42d1fe74fdbf2dead3866)
+        ;
+
+        
+    
+    
+            var circle_95b36e226cf6cba75d09d4e1241c3726 = L.circle(
+                [49.9015535, 10.8971309],
+                {"bubblingMouseEvents": true, "color": "#90EE90", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#90EE90", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_cde66d79bad48fd246545944ca175a1a = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_95ef3f25eb938db7114658851dd6d2d5 = $(`<div id="html_95ef3f25eb938db7114658851dd6d2d5" style="width: 100.0%; height: 100.0%;"><div><b style='color:green'>safe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:27:37</td><td></td><td>227.0</td><td>-1.80</td></tr></table></div></div>`)[0];
+                popup_cde66d79bad48fd246545944ca175a1a.setContent(html_95ef3f25eb938db7114658851dd6d2d5);
+            
+        
+
+        circle_95b36e226cf6cba75d09d4e1241c3726.bindPopup(popup_cde66d79bad48fd246545944ca175a1a)
+        ;
+
+        
+    
+    
+            var circle_cd5d0a7cf93e8e1afaf399390582827c = L.circle(
+                [49.9020085, 10.896255633333334],
+                {"bubblingMouseEvents": true, "color": "#90EE90", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#90EE90", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_63684f84d79f6c4d8236c5eba89115f9 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_8d1787de0cac20e82718eeeb472da349 = $(`<div id="html_8d1787de0cac20e82718eeeb472da349" style="width: 100.0%; height: 100.0%;"><div><b style='color:green'>safe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:27:23</td><td></td><td>161.0</td><td>1.30</td></tr><tr><td>2025-07-31 13:27:19</td><td>289.0</td><td>191.0</td><td>3.40</td></tr><tr><td>2025-07-31 13:27:14</td><td></td><td>213.0</td><td>3.10</td></tr></table></div></div>`)[0];
+                popup_63684f84d79f6c4d8236c5eba89115f9.setContent(html_8d1787de0cac20e82718eeeb472da349);
+            
+        
+
+        circle_cd5d0a7cf93e8e1afaf399390582827c.bindPopup(popup_63684f84d79f6c4d8236c5eba89115f9)
+        ;
+
+        
+    
+    
+            var circle_8f83a2e08ad101c674e1c080cf1846a1 = L.circle(
+                [49.9037251, 10.8918842],
+                {"bubblingMouseEvents": true, "color": "#FFA07A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFA07A", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_b4cb0f96e729095521eac8630441490b = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_f0069ac16382ef7dc72f9f8b41be3352 = $(`<div id="html_f0069ac16382ef7dc72f9f8b41be3352" style="width: 100.0%; height: 100.0%;"><div><b style='color:red'>unsafe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:25:16</td><td>215.0</td><td>144.0</td><td>-4.70</td></tr></table></div></div>`)[0];
+                popup_b4cb0f96e729095521eac8630441490b.setContent(html_f0069ac16382ef7dc72f9f8b41be3352);
+            
+        
+
+        circle_8f83a2e08ad101c674e1c080cf1846a1.bindPopup(popup_b4cb0f96e729095521eac8630441490b)
+        ;
+
+        
+    
+    
+            var circle_7c2f642fc673cad17a1ba60a0d3dc5ce = L.circle(
+                [49.9035448, 10.8915712],
+                {"bubblingMouseEvents": true, "color": "#FFA07A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFA07A", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_66f79b54583f554c70ebf7b444d3b9a4 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_c9d9e73c6da2098ce596750ff6ca7b18 = $(`<div id="html_c9d9e73c6da2098ce596750ff6ca7b18" style="width: 100.0%; height: 100.0%;"><div><b style='color:red'>unsafe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:25:08</td><td>167.0</td><td>130.0</td><td>-0.50</td></tr></table></div></div>`)[0];
+                popup_66f79b54583f554c70ebf7b444d3b9a4.setContent(html_c9d9e73c6da2098ce596750ff6ca7b18);
+            
+        
+
+        circle_7c2f642fc673cad17a1ba60a0d3dc5ce.bindPopup(popup_66f79b54583f554c70ebf7b444d3b9a4)
+        ;
+
+        
+    
+    
+            var circle_a40747cc528ca74dc29b530a6e5ccec2 = L.circle(
+                [49.90329345, 10.89118535],
+                {"bubblingMouseEvents": true, "color": "#FFA07A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFA07A", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_b5e2cd85ddcf29acfe96e8f87bb118a2 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_0754275e67375215f069ce973a0e06da = $(`<div id="html_0754275e67375215f069ce973a0e06da" style="width: 100.0%; height: 100.0%;"><div><b style='color:red'>unsafe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:25:00</td><td>132.0</td><td>105.0</td><td>1.51</td></tr><tr><td>2025-07-31 13:24:56</td><td>118.0</td><td>140.0</td><td>2.20</td></tr></table></div></div>`)[0];
+                popup_b5e2cd85ddcf29acfe96e8f87bb118a2.setContent(html_0754275e67375215f069ce973a0e06da);
+            
+        
+
+        circle_a40747cc528ca74dc29b530a6e5ccec2.bindPopup(popup_b5e2cd85ddcf29acfe96e8f87bb118a2)
+        ;
+
+        
+    
+    
+            var circle_86869ae20af4cd533f8ef4d11399624f = L.circle(
+                [49.9030864, 10.8908384],
+                {"bubblingMouseEvents": true, "color": "#FFA07A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFA07A", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_534fb84ba87b408feae8021043298c4e = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_74345ae008b66d3c6bda0a8ad30b7d5e = $(`<div id="html_74345ae008b66d3c6bda0a8ad30b7d5e" style="width: 100.0%; height: 100.0%;"><div><b style='color:red'>unsafe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:24:50</td><td>131.0</td><td>143.0</td><td>4.50</td></tr><tr><td>2025-07-31 13:24:50</td><td>131.0</td><td>144.0</td><td>4.50</td></tr></table></div></div>`)[0];
+                popup_534fb84ba87b408feae8021043298c4e.setContent(html_74345ae008b66d3c6bda0a8ad30b7d5e);
+            
+        
+
+        circle_86869ae20af4cd533f8ef4d11399624f.bindPopup(popup_534fb84ba87b408feae8021043298c4e)
+        ;
+
+        
+    
+    
+            var circle_045af873db0c0f15669a4da43b2335d5 = L.circle(
+                [49.9008114, 10.8843938],
+                {"bubblingMouseEvents": true, "color": "#90EE90", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#90EE90", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_5dea7ea43ca3a0391c95c8035143af87 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_1ccc10f362d1f7fe5800262958dbc98c = $(`<div id="html_1ccc10f362d1f7fe5800262958dbc98c" style="width: 100.0%; height: 100.0%;"><div><b style='color:green'>safe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:21:20</td><td></td><td>178.0</td><td>2.30</td></tr></table></div></div>`)[0];
+                popup_5dea7ea43ca3a0391c95c8035143af87.setContent(html_1ccc10f362d1f7fe5800262958dbc98c);
+            
+        
+
+        circle_045af873db0c0f15669a4da43b2335d5.bindPopup(popup_5dea7ea43ca3a0391c95c8035143af87)
+        ;
+
+        
+    
+    
+            var circle_0309764358a7fe56fa94e4fc412d81df = L.circle(
+                [49.900388, 10.8853775],
+                {"bubblingMouseEvents": true, "color": "#90EE90", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#90EE90", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_1c4ddac45e5af87fc02985d4b380b15c = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_491e8ab2924e58001eba3bb31f31ed04 = $(`<div id="html_491e8ab2924e58001eba3bb31f31ed04" style="width: 100.0%; height: 100.0%;"><div><b style='color:green'>safe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:21:00</td><td></td><td>230.0</td><td>-2.80</td></tr></table></div></div>`)[0];
+                popup_1c4ddac45e5af87fc02985d4b380b15c.setContent(html_491e8ab2924e58001eba3bb31f31ed04);
+            
+        
+
+        circle_0309764358a7fe56fa94e4fc412d81df.bindPopup(popup_1c4ddac45e5af87fc02985d4b380b15c)
+        ;
+
+        
+    
+    
+            var circle_37f241a2a76872ed74afaa21712f38d9 = L.circle(
+                [49.8996573, 10.8864778],
+                {"bubblingMouseEvents": true, "color": "#90EE90", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#90EE90", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_68c1d058ebafabf03e8f6fb0a4d97fd1 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_22028aa4c59efb462a56e6c1673000df = $(`<div id="html_22028aa4c59efb462a56e6c1673000df" style="width: 100.0%; height: 100.0%;"><div><b style='color:green'>safe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:20:34</td><td></td><td>222.0</td><td>2.10</td></tr></table></div></div>`)[0];
+                popup_68c1d058ebafabf03e8f6fb0a4d97fd1.setContent(html_22028aa4c59efb462a56e6c1673000df);
+            
+        
+
+        circle_37f241a2a76872ed74afaa21712f38d9.bindPopup(popup_68c1d058ebafabf03e8f6fb0a4d97fd1)
+        ;
+
+        
+    
+    
+            var circle_a33f87078a605d8ab8ba30608f49eb35 = L.circle(
+                [49.8994262, 10.8867906],
+                {"bubblingMouseEvents": true, "color": "#FFA07A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFA07A", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_02258d565d1645120c3e8cf1acc7cc15 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_9ce91a40a7d63b6d3597cae4c34a6c45 = $(`<div id="html_9ce91a40a7d63b6d3597cae4c34a6c45" style="width: 100.0%; height: 100.0%;"><div><b style='color:red'>unsafe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:20:26</td><td></td><td>149.0</td><td>-0.90</td></tr></table></div></div>`)[0];
+                popup_02258d565d1645120c3e8cf1acc7cc15.setContent(html_9ce91a40a7d63b6d3597cae4c34a6c45);
+            
+        
+
+        circle_a33f87078a605d8ab8ba30608f49eb35.bindPopup(popup_02258d565d1645120c3e8cf1acc7cc15)
+        ;
+
+        
+    
+    
+            var circle_c1001f271c6d9cc3f61a9d2dd8e9cb09 = L.circle(
+                [49.8984094, 10.8879052],
+                {"bubblingMouseEvents": true, "color": "#FFA07A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFA07A", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_5968fcd3bc1b2a7e2ca8700704d50623 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_4afb4db9f909019a5d2ef9c0680221e2 = $(`<div id="html_4afb4db9f909019a5d2ef9c0680221e2" style="width: 100.0%; height: 100.0%;"><div><b style='color:red'>unsafe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:19:58</td><td>279.0</td><td>129.0</td><td>0.00</td></tr><tr><td>2025-07-31 13:19:58</td><td>279.0</td><td>134.0</td><td>0.00</td></tr></table></div></div>`)[0];
+                popup_5968fcd3bc1b2a7e2ca8700704d50623.setContent(html_4afb4db9f909019a5d2ef9c0680221e2);
+            
+        
+
+        circle_c1001f271c6d9cc3f61a9d2dd8e9cb09.bindPopup(popup_5968fcd3bc1b2a7e2ca8700704d50623)
+        ;
+
+        
+    
+    
+            var circle_79d31f476d9687e2a9bc4f9aaa913e5d = L.circle(
+                [49.8977077, 10.8868147],
+                {"bubblingMouseEvents": true, "color": "#FFA07A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFA07A", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_308145d8f01f8a942d0e8770a10907f0 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_38314072de9845550407e6303d8e062b = $(`<div id="html_38314072de9845550407e6303d8e062b" style="width: 100.0%; height: 100.0%;"><div><b style='color:red'>unsafe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:19:06</td><td>102.0</td><td>197.0</td><td>0.20</td></tr></table></div></div>`)[0];
+                popup_308145d8f01f8a942d0e8770a10907f0.setContent(html_38314072de9845550407e6303d8e062b);
+            
+        
+
+        circle_79d31f476d9687e2a9bc4f9aaa913e5d.bindPopup(popup_308145d8f01f8a942d0e8770a10907f0)
+        ;
+
+        
+    
+    
+            var circle_12fe5d791cc68067f89c57592d6401f1 = L.circle(
+                [49.8968017, 10.886087],
+                {"bubblingMouseEvents": true, "color": "#FFA07A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFA07A", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_b78fcdc9a2e3be112ce5a54f486c3090 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_c9fddcd749cc3a034bcc06df9fc27a68 = $(`<div id="html_c9fddcd749cc3a034bcc06df9fc27a68" style="width: 100.0%; height: 100.0%;"><div><b style='color:red'>unsafe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:18:58</td><td>95.0</td><td>218.0</td><td>-1.90</td></tr></table></div></div>`)[0];
+                popup_b78fcdc9a2e3be112ce5a54f486c3090.setContent(html_c9fddcd749cc3a034bcc06df9fc27a68);
+            
+        
+
+        circle_12fe5d791cc68067f89c57592d6401f1.bindPopup(popup_b78fcdc9a2e3be112ce5a54f486c3090)
+        ;
+
+        
+    
+    
+            var circle_e3b47c8776b61698352cdb9e97ddbf17 = L.circle(
+                [49.8965466, 10.8858342],
+                {"bubblingMouseEvents": true, "color": "#FFA07A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFA07A", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_ad082c9ffbed0420c806e9403ec94b0a = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_1db276c8801782ecd5c02404fe7df3d4 = $(`<div id="html_1db276c8801782ecd5c02404fe7df3d4" style="width: 100.0%; height: 100.0%;"><div><b style='color:red'>unsafe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:18:47</td><td></td><td>142.0</td><td>2.00</td></tr><tr><td>2025-07-31 13:18:47</td><td></td><td>142.0</td><td>2.00</td></tr></table></div></div>`)[0];
+                popup_ad082c9ffbed0420c806e9403ec94b0a.setContent(html_1db276c8801782ecd5c02404fe7df3d4);
+            
+        
+
+        circle_e3b47c8776b61698352cdb9e97ddbf17.bindPopup(popup_ad082c9ffbed0420c806e9403ec94b0a)
+        ;
+
+        
+    
+    
+            var circle_cdf4e16919defc5991c491d8da710ae2 = L.circle(
+                [49.8963492, 10.8856574],
+                {"bubblingMouseEvents": true, "color": "#FFA07A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFA07A", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_1456370c2ceccbe050c1094fee68ded0 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_8619162bc403ae84ea32e41a00785fff = $(`<div id="html_8619162bc403ae84ea32e41a00785fff" style="width: 100.0%; height: 100.0%;"><div><b style='color:red'>unsafe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:18:40</td><td>114.0</td><td>126.0</td><td>-1.55</td></tr><tr><td>2025-07-31 13:18:39</td><td>89.0</td><td>146.0</td><td>-1.55</td></tr></table></div></div>`)[0];
+                popup_1456370c2ceccbe050c1094fee68ded0.setContent(html_8619162bc403ae84ea32e41a00785fff);
+            
+        
+
+        circle_cdf4e16919defc5991c491d8da710ae2.bindPopup(popup_1456370c2ceccbe050c1094fee68ded0)
+        ;
+
+        
+    
+    
+            var circle_d4de7a1be497cfaf2e56d216d86b0624 = L.circle(
+                [49.896140933333335, 10.885396499999999],
+                {"bubblingMouseEvents": true, "color": "#FFA07A", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFA07A", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_647adbb362944726de2edbeb952962d3);
+        
+    
+        var popup_b0c8f297d889e9cceb31b27319d977b1 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_6a6cd59003e8ae309bb3140ded2c4a44 = $(`<div id="html_6a6cd59003e8ae309bb3140ded2c4a44" style="width: 100.0%; height: 100.0%;"><div><b style='color:red'>unsafe</b><table border=1 cellpadding=3 style='font-size:11px'><tr><th>Time</th><th>Right</th><th>Left</th><th>HRΔ</th></tr><tr><td>2025-07-31 13:18:31</td><td>160.0</td><td>142.0</td><td>-0.60</td></tr><tr><td>2025-07-31 13:18:26</td><td>229.0</td><td>209.0</td><td>-2.60</td></tr><tr><td>2025-07-31 13:18:31</td><td>160.0</td><td>150.0</td><td>-0.60</td></tr></table></div></div>`)[0];
+                popup_b0c8f297d889e9cceb31b27319d977b1.setContent(html_6a6cd59003e8ae309bb3140ded2c4a44);
+            
+        
+
+        circle_d4de7a1be497cfaf2e56d216d86b0624.bindPopup(popup_b0c8f297d889e9cceb31b27319d977b1)
+        ;
+
+        
+    
+    
+    var s=document.createElement('style');
+    s.innerHTML=`.leaflet-tile-pane{filter:brightness(1.1) saturate(0.9);}
+                 .leaflet-container{background:#fff;}
+                 .leaflet-popup-content{max-height:260px;overflow:auto;}`;
+    document.head.appendChild(s);
+    
+</script>
+</html>

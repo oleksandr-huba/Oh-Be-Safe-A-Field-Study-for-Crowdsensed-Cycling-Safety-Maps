@@ -1,0 +1,68 @@
+Submission_timestamp,Experience_level,Experience_group,Stress_level,Route_number,Experiment_id,Gender,Age_group,Name,4[Calmness],4[Tension],4[Upset],4[Relaxation],4[Contentment],4[Worry],21[Calmness],21[Tension],21[Upset],21[Relaxation],21[Contentment],21[Worry],Before_exp,After_exp
+30-07-2025 16:18:00,5,experienced,stressed,2,1,Male,18-24,Alex,2,3,1,4,2,2,4,4,4,4,4,1,2.33,3.5
+30-07-2025 16:20:00,5,experienced,stressed,2,1,Male,25-34,Miran (OBS),3,1,1,3,3,1,3,3,1,3,2,2,2.0,2.33
+30-07-2025 16:23:00,5,experienced,relaxing,1,2,Male,25-34,Ibrahim,3,3,3,4,4,2,1,3,3,2,3,2,3.17,2.33
+30-07-2025 16:24:00,2,not_experienced,stressed,1,3,Female,18-24,Jingyi,2,1,1,2,2,1,2,2,1,3,2,1,1.5,1.83
+30-07-2025 16:25:00,5,experienced,stressed,1,4,Male,18-24,Miran (OBS),1,1,1,1,2,1,1,1,1,1,1,4,1.17,1.5
+31-07-2025 02:53:00,5,experienced,stressed,1,5,Male,25-34,Sajjad (OBS),2,1,1,2,3,1,2,1,1,3,4,1,1.67,2.0
+31-07-2025 14:33;00,5,experienced,stressed,1,6,Male,18-24,Alex,1,1,1,1,2,1,1,2,1,1,1,4,1.17,1.67
+31-07-2025 14:35:00,5,experienced,no_change,1,7,Male,18-24,Simon (OBS),1,1,1,1,2,1,1,1,1,1,2,1,1.17,1.17
+31-07-2025 14:37:00,5,experienced,no_change,1,8,Male,18-24,Alex (OBS),1,1,1,1,2,1,1,1,1,1,2,1,1.17,1.17
+31-07-2025 15:06:00,5,experienced,stressed,1,9,Male,18-24,Alex,1,1,1,1,2,1,1,1,1,1,4,1,1.17,1.5
+31-07-2025 15:08:00,5,experienced,stressed,1,10,Male,18-24,Alex,1,1,1,1,1,1,1,1,1,1,2,1,1.0,1.17
+31-07-2025 15:09:00,3,not_experienced,no_change,1,10,Male,18-24,Alex,1,1,1,1,1,1,1,1,1,1,1,1,1.0,1.0
+31-07-2025 18:40:00,5,experienced,stressed,3,11,Male,25-34,Miran (OBS),2,2,1,3,3,2,3,3,2,4,3,3,2.17,3.0
+31-07-2025 18:50:00,5,experienced,no_change,4,15,Male,25-34,Miran,3,2,1,4,4,3,3,3,2,4,3,2,2.83,2.83
+01-08-2025 15:38:01,4,experienced,stressed,1,17,Male,25-34,Anthony,1,1,1,2,2,1,2,1,1,4,4,1,1.33,2.17
+01-08-2025 15:38:02,4,experienced,stressed,2,12,Male,25-34,Anthony,1,1,1,2,2,1,2,1,1,4,4,1,1.33,2.17
+03-08-2025 17:37:00,5,experienced,stressed,2,13,Male,25-34,Anthony (OBS),2,1,1,2,4,1,2,1,1,4,4,1,1.83,2.17
+03-08-2025 20:25:00,5,experienced,relaxing,2,14,Male,25-34,Anthony,3,3,1,3,3,2,2,2,1,2,2,1,2.5,1.67
+04-08-2025 13:30:00,4,experienced,stressed,4,27,Female,18-24,Lina (OBS),1,2,1,2,1,1,2,3,1,1,1,2,1.33,1.67
+04-08-2025 13:37:00,4,experienced,stressed,3,25,Female,18-24,Lina,1,2,1,2,1,1,3,4,3,3,3,3,1.33,3.17
+04-08-2025 17:12:00,3,not_experienced,relaxing,1,28,Female,18-24,Jingyi,2,1,1,3,2,2,2,1,1,3,2,1,1.83,1.67
+04-08-2025 17:34:00,3,not_experienced,relaxing,1,29,Female,18-24,Jingyi,2,2,1,2,4,1,2,1,1,2,2,1,2.0,1.5
+04-08-2025 17:48:00,3,not_experienced,relaxing,1,30,Female,18-24,Jingyi,2,1,1,2,3,1,2,1,1,2,2,1,1.67,1.5
+04-08-2025 19:47:00,3,not_experienced,stressed,1,18,Male,25-34,Anthony,2,2,1,3,2,2,3,3,3,3,3,2,2.0,2.83
+04-08-2025 19:51:00,3,not_experienced,stressed,2,14,Male,25-34,Anthony,2,2,2,4,4,4,3,3,3,3,3,4,3.0,3.17
+05-08-2025 18:25:00,4,experienced,no_change,1,29,Female,18-24,Lina (OBS),2,1,1,3,3,1,2,1,1,3,3,1,1.83,1.83
+05-08-2025 18:32:00,4,experienced,stressed,1,30,Female,18-24,Lina (OBS),2,1,1,3,4,1,3,2,1,3,3,1,2.0,2.17
+05-08-2025 21:23:00,5,experienced,stressed,5,33,Male,18-24,Alex,1,1,1,2,3,1,4,4,2,4,4,4,1.5,3.67
+05-08-2025 21:34:00,5,experienced,stressed,5,34,Male,18-24,Alex,1,1,1,1,1,1,4,1,4,1,4,1,1.0,2.5
+06-08-2025 16:23:00,3,not_experienced,stressed,5,38,Female,18-24,Jingyi,3,1,1,3,2,1,3,3,1,3,3,1,1.83,2.33
+06-08-2025 16:43:00,3,not_experienced,no_change,5,39,Female,18-24,Jingyi,3,2,1,3,3,1,3,3,1,3,2,1,2.17,2.17
+06-08-2025 17:13:01,5,experienced,stressed,2,16,Male,25-34,Anthony (OBS),2,1,1,2,2,1,3,1,1,4,4,1,1.5,2.33
+06-08-2025 17:13:02,5,experienced,stressed,2,19,Male,25-34,Miran (OBS),2,1,1,3,3,1,3,1,1,4,4,1,1.83,2.33
+06-08-2025 17:13:03,5,experienced,stressed,2,20,Male,25-34,Miran,2,1,1,3,3,1,3,1,1,4,4,1,1.83,2.33
+06-08-2025 20:33:00,4,experienced,no_change,1,40,Female,18-24,Ellen (OBS),3,1,1,3,2,1,3,1,1,3,2,1,1.83,1.83
+06-08-2025 20:37:00,4,experienced,stressed,1,41,Female,18-24,Ellen (OBS),3,1,1,3,2,1,3,3,2,3,3,2,1.83,2.67
+06-08-2025 20:40:00,4,experienced,no_change,1,42,Female,18-24,Ellen (OBS),2,2,2,3,2,1,3,1,2,2,3,1,2.0,2.0
+06-08-2025 20:43:00,4,experienced,stressed,1,43,Female,18-24,Ellen (OBS),2,1,2,2,2,1,3,2,1,3,3,2,1.67,2.33
+07-08-2025 16:16:00,5,experienced,stressed,5,35,Male,18-24,Alex,4,3,3,4,4,3,4,4,4,4,4,4,3.5,4.0
+07-08-2025 16:18:00,5,experienced,no_change,5,35,Male,18-24,Alex,4,4,4,4,4,4,4,4,4,4,4,4,4.0,4.0
+07-08-2025 16:20:00,3,not_experienced,no_change,3,22,Male,18-24,Alex (OBS),3,2,2,3,3,2,3,2,2,3,3,2,2.5,2.5
+07-08-2025 16:22:00,3,not_experienced,stressed,5,35,Male,25-34,Miran (OBS),4,1,4,4,4,4,4,4,4,4,4,4,3.5,4.0
+07-08-2025 16:24:00,5,experienced,no_change,5,35,Male,25-34,Miran (OBS),4,4,4,4,4,4,4,4,4,4,4,4,4.0,4.0
+07-08-2025 16:26:00,5,experienced,no_change,4,21,Male,25-34,Miran (OBS),4,4,4,4,4,4,4,4,4,4,4,4,4.0,4.0
+07-08-2025 16:27:00,5,experienced,no_change,4,36,Male,18-24,Alex,4,4,4,4,4,4,4,4,4,4,4,4,4.0,4.0
+07-08-2025 16:29:00,5,experienced,stressed,2,23,Male,25-34,Ibrahim,1,1,1,1,1,1,3,1,1,3,3,1,1.0,2.0
+07-08-2025 16:31:00,4,experienced,stressed,2,24,Male,25-34,,2,2,1,2,3,1,3,3,2,4,4,2,1.83,3.0
+08-08-2025 18:02:00,4,experienced,stressed,1,44,Female,18-24,Ellen (OBS),3,1,1,2,2,1,3,1,1,3,2,1,1.67,1.83
+08-08-2025 18:06:00,4,experienced,stressed,1,45,Female,18-24,Ellen (OBS),3,1,1,3,2,1,3,1,1,3,3,1,1.83,2.0
+08-08-2025 18:08:00,4,experienced,no_change,1,46,Female,18-24,Ellen (OBS),3,1,1,3,3,1,3,1,1,3,3,1,2.0,2.0
+08-08-2025 18:11:00,4,experienced,stressed,1,47,Female,18-24,Ellen (OBS),3,1,1,3,3,1,3,2,1,3,3,1,2.0,2.17
+08-08-2025 19:31:00,4,experienced,relaxing,1,44,Male,18-24,Alex,2,2,1,3,3,2,2,2,1,1,3,1,2.17,1.67
+08-08-2025 19:34:00,4,experienced,relaxing,1,45,Male,18-24,Alex,2,1,1,2,3,1,2,1,1,1,3,1,1.67,1.5
+08-08-2025 19:36:00,5,experienced,stressed,1,46,Male,18-24,Alex,1,1,1,1,1,1,4,4,4,4,4,2,1.0,3.67
+08-08-2025 19:39:00,4,experienced,relaxing,1,47,Male,18-24,Alex,2,1,1,3,3,2,2,2,1,2,2,2,2.0,1.83
+08-08-2025 19:43:00,5,experienced,stressed,3,48,Male,18-24,Alex (OBS),3,2,1,4,4,3,4,4,4,4,4,4,2.83,4.0
+08-08-2025 19:46:00,5,experienced,no_change,4,37,Male,18-24,Alex (OBS),4,4,2,4,4,3,4,4,4,4,4,1,3.5,3.5
+08-08-2025 21:04:00,4,experienced,stressed,4,50,Female,18-24,Lina (OBS),1,1,1,1,1,1,2,2,3,1,1,2,1.0,1.83
+08-08-2025 21:08:00,4,experienced,stressed,3,51,Female,18-24,Lina,1,1,1,1,1,1,2,2,2,2,2,1,1.0,1.83
+12-08-2025 13:45:00,5,experienced,relaxing,2,26,Male,25-34,,3,3,1,3,3,2,2,2,1,1,4,1,2.5,1.83
+12-08-2025 13:47:00,5,experienced,relaxing,2,31,Male,18-24,Alex,3,1,1,3,3,2,1,1,1,1,3,1,2.17,1.33
+13-08-2025 04:15:00,5,experienced,relaxing,2,32,Male,18-24,Alex,3,3,1,4,4,2,3,2,1,4,4,1,2.83,2.5
+13-08-2025 04:17:00,5,experienced,relaxing,2,52,Male,18-24,Alex,3,2,1,4,4,2,2,2,1,4,4,1,2.67,2.33
+13-08-2025 04:19:00,5,experienced,relaxing,2,53,Male,18-24,Alex,1,1,1,3,4,1,1,1,1,1,4,1,1.83,1.5
+13-08-2025 04:21:00,5,experienced,stressed,2,54,Male,18-24,Alex (OBS),1,1,1,1,4,1,2,1,2,3,4,1,1.5,2.17
+13-08-2025 04:23:00,5,experienced,stressed,2,55,Male,18-24,Alex (OBS),1,1,1,1,4,1,4,4,4,4,4,4,1.5,4.0
+13-08-2025 04:24:00,5,experienced,stressed,2,56,Male,18-24,Alex (OBS),2,3,1,3,4,1,4,4,4,4,4,3,2.33,3.83
